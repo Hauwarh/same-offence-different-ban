@@ -117,10 +117,10 @@ def title_frame(t, dur):
     f1 = barlow(132); f2 = barlow(132)
     p1 = ease_out((t - 0.9) / 0.55)
     if p1 > 0:
-        draw_center(d, 262 + 40 * (1 - p1), 'SAME OFFENCE.', f1, CHALK, int(255 * p1))
+        draw_center(d, 262 + 40 * (1 - p1), 'SAME OFFENCE,', f1, CHALK, int(255 * p1))
     p2 = ease_out((t - 1.35) / 0.55)
     if p2 > 0:
-        draw_center(d, 392 + 40 * (1 - p2), 'DIFFERENT BAN.', f2, YEL, int(255 * p2))
+        draw_center(d, 392 + 40 * (1 - p2), 'DIFFERENT BAN', f2, YEL, int(255 * p2))
     # divider
     p3 = ease_io((t - 2.0) / 0.6)
     if p3 > 0:

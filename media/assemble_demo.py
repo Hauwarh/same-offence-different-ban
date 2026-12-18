@@ -26,21 +26,17 @@ def mono(sz):
     return f
 
 def lower_third(name, kicker, headline, accent=CYAN):
-    """Full-frame transparent PNG with a lower-third caption at bottom-left."""
-    img = Image.new('RGBA', (1280, 720), (0, 0, 0, 0))
+    """1280x92 caption BAND (bottom strip only). It is vstacked strictly BELOW the app footage."""
+    img = Image.new('RGBA', (1280, BAND), (7, 11, 18, 255))
     d = ImageDraw.Draw(img)
+    # thin divider line separating the caption band from the app footage above
+    d.line([(0, 0), (1280, 0)], fill=(40, 60, 86, 255), width=1)
     fk, fh = mono(15), barlow(34)
     wk = d.textlength(kicker, font=fk); wh = d.textlength(headline, font=fh)
     w = int(max(wk, wh) + 64)
-    x0, y0, h = 28, 720 - BAND + 10, BAND - 20
-    # subtle shadow
-    sh = Image.new('RGBA', img.size, (0, 0, 0, 0))
-    ImageDraw.Draw(sh).rounded_rectangle([x0 + 4, y0 + 6, x0 + w + 4, y0 + h + 6], radius=8, fill=(0, 0, 0, 120))
-    from PIL import ImageFilter
-    img.alpha_composite(sh.filter(ImageFilter.GaussianBlur(8)))
-    d.rounded_rectangle([x0, y0, x0 + w, y0 + h], radius=8, fill=(7, 11, 18, 232), outline=(40, 60, 86, 255), width=1)
+    x0, y0, h = 28, 10, BAND - 20
+    d.rounded_rectangle([x0, y0, x0 + w, y0 + h], radius=8, fill=(12, 18, 28, 255), outline=(40, 60, 86, 255), width=1)
     d.rounded_rectangle([x0, y0, x0 + 8, y0 + h], radius=3, fill=accent + (255,))
-    # small card icon
     d.text((x0 + 26, y0 + 10), kicker, font=fk, fill=accent + (255,))
     d.text((x0 + 26, y0 + 34), headline, font=fh, fill=CHALK + (255,))
     p = os.path.join(LT, name + '.png')
@@ -60,7 +56,7 @@ order = ['title', 'beat2', 'beat3', 'beat4', 'beat5', 'outro']
 
 def seg_from_clip(src, start, dur, out):
     run(['ffmpeg', '-y', '-v', 'error', '-ss', '%.3f' % start, '-i', os.path.join(RAW, src), '-t', '%.3f' % dur,
-         '-vf', 'fps=%d,scale=-2:%d:flags=lanczos,pad=1280:720:(ow-iw)/2:0:color=0x070B12,setsar=1,format=yuv420p' % (FPS, 720 - BAND), '-an',
+         '-vf', 'fps=%d,scale=1280:%d:force_original_aspect_ratio=decrease:flags=lanczos,pad=1280:%d:(ow-iw)/2:(oh-ih)/2:color=0x070B12,setsar=1,format=yuv420p' % (FPS, 720 - BAND, 720 - BAND), '-an',
          '-c:v', 'libx264', '-preset', 'fast', '-crf', '14', out])
 
 def seg_from_frames(folder, dur, out):
@@ -103,8 +99,9 @@ for b in ['beat2', 'beat3', 'beat4', 'beat5']:
     joined = os.path.join(SEG, b + '_joined.mp4')
     run(['ffmpeg', '-y', '-v', 'error', '-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy', joined])
     dur = sum(du for _, du in cuts)
-    # overlay lower thirds with slide/fade
-    inputs = ['-i', joined]
+    # Caption band: build a 1280x92 strip (dark base + animated captions), then vstack it
+    # strictly BELOW the 1280x628 app footage, so the band occupies y=628..720 and never covers the app.
+    inputs = ['-f', 'lavfi', '-t', '%.3f' % dur, '-i', 'color=c=0x070B12:s=1280x%d:r=%d' % (BAND, FPS)]
     fc = []
     last = '0:v'
     for j, (a, z, nm, kick, head, acc) in enumerate(captions[b]):
@@ -115,8 +112,13 @@ for b in ['beat2', 'beat3', 'beat4', 'beat5']:
         # slide in from left: x offset from -60 to 0 during fade-in
         fc.append("[%s][l%d]overlay=x='if(lt(t,%.2f),-60*pow(1-min(1,max(0,(t-%.2f)/0.35)),3),0)':y=0:eof_action=pass:format=auto[v%d]" % (last, j, a + 0.35, a, j))
         last = 'v%d' % j
+    fc.append('[%s]format=yuv420p,setsar=1[band]' % last)
+    inputs += ['-i', joined]
+    jidx = len(captions[b]) + 1
+    fc.append('[%d:v]scale=1280:%d,setsar=1,format=yuv420p[app]' % (jidx, 720 - BAND))
+    fc.append('[app][band]vstack=inputs=2,format=yuv420p[outv]')
     out = os.path.join(SEG, b + '.mp4')
-    run(['ffmpeg', '-y', '-v', 'error'] + inputs + ['-filter_complex', ';'.join(fc), '-map', '[%s]' % last,
+    run(['ffmpeg', '-y', '-v', 'error'] + inputs + ['-filter_complex', ';'.join(fc), '-map', '[outv]',
          '-t', '%.3f' % dur, '-r', str(FPS), '-c:v', 'libx264', '-preset', 'fast', '-crf', '14', '-pix_fmt', 'yuv420p', out])
     segments.append((b, out, dur))
 
