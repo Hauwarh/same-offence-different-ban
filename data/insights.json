@@ -1,0 +1,249 @@
+{
+ "insights": [
+  {
+   "insight_id": "I01",
+   "title": "One aggravated-breach guideline, a three-fold spread: 6 to 18 matches",
+   "metric_badge": "6 → 18 matches",
+   "summary": "Under the same E3.2 'aggravated breach' framework, isolated first-time comments land on the six-match floor, while a repeat offender can reach 18 matches. The reasons show the Commission adjusting within, and then above, the published 6–12 match range for repeated use, prior record and lack of insight.",
+   "evidence": [
+    {
+     "case_id": "FA-370",
+     "label": "James Clifton",
+     "sanction": "Six-match suspension, a £250 fine and the mandatory face-to-face education programme",
+     "note": "A single homophobic insult towards the referee, admitted; the Commission found no aggravating factors on top of the circumstances that led to the aggravated breach.",
+     "pdf_url": "https://www.thefa.com/-/media/files/thefaportal/governance-docs/discipline-cases/2024/the-fa-v-james-clifton---21-march-2024.ashx",
+     "pdf_filename": "the-fa-v-james-clifton---21-march-2024.pdf"
+    },
+    {
+     "case_id": "FA-369",
+     "label": "Kenan McKenzie-Grey",
+     "sanction": "6-match suspension and a £70 fine",
+     "note": "Apology and welfare intervention were credited, and the Commission concluded the six-match standard minimum was appropriate.",
+     "pdf_url": "https://www.thefa.com/-/media/files/thefaportal/governance-docs/discipline-cases/2023/the-fa-v-kenan-mckenzie-grey---19-december-2022.ashx",
+     "pdf_filename": "the-fa-v-kenan-mckenzie-grey---19-december-2022.pdf"
+    },
+    {
+     "case_id": "FA-390",
+     "label": "Mitchell Duggan",
+     "sanction": "8-match suspension and a £100 fine",
+     "note": "A prior discriminatory record was treated as aggravating, and the Commission applied no mitigation by reference to it.",
+     "pdf_url": "https://www.thefa.com/-/media/files/thefaportal/governance-docs/discipline-cases/2024/the-fa-v-mitchell-duggan---26-april-2024.ashx",
+     "pdf_filename": "the-fa-v-mitchell-duggan---26-april-2024.pdf"
+    },
+    {
+     "case_id": "FA-126",
+     "label": "Sam Finley",
+     "sanction": "13-match suspension and a £2,000 fine",
+     "note": "A third aggravated breach, including a second use of the same slur despite past training, lifted the sanction beyond the 12-match top of the range.",
+     "pdf_url": "https://www.thefa.com/-/media/files/thefaportal/governance-docs/discipline-cases/2025/the-fa-v-sam-finley---22-april-2025.ashx",
+     "pdf_filename": "the-fa-v-sam-finley---22-april-2025.pdf"
+    },
+    {
+     "case_id": "FA-397",
+     "label": "Mitchell Duggan (second case)",
+     "sanction": "18-match suspension and a £750 fine",
+     "note": "The further-offence guideline applied, with its presumption that a second or further offence will be sanctioned above 12 matches.",
+     "pdf_url": "https://www.thefa.com/-/media/files/thefaportal/governance-docs/discipline-cases/2024/the-fa-v-mitchell-duggan---14-may-2024.ashx",
+     "pdf_filename": "the-fa-v-mitchell-duggan---14-may-2024.pdf"
+    }
+   ],
+   "fair_takeaway": "Appendix 1 sets a 6–12 match range with six as the 'Standard Minimum', but its 'SECOND OR FURTHER OFFENCES' clause presumes a sanction higher than the 12-match top end. That structural escalation, together with aggravating factors such as repeated use and prior record, explains why one rule produces 6, 8, 13 and 18-match outcomes."
+  },
+  {
+   "insight_id": "I02",
+   "title": "Betting bans: the same E8 rule spans a £500 fine to eight months plus £50,000",
+   "metric_badge": "£500 → £50,000; 0 → 8 months",
+   "summary": "E8 betting cases in the archive range from a £500 fine with no playing sanction to an eight-month ban and a £50,000 fine. The reasons attribute the spread to the category of bets (own club, spot bets), the number and size of stakes, self-reporting and co-operation, and evidence of gambling addiction.",
+   "evidence": [
+    {
+     "case_id": "FA-063",
+     "label": "Ivan Toney",
+     "sanction": "8-month suspension and a £50,000 fine",
+     "note": "232 admitted breaches, including bets against his own team and on himself to score; the Commission gave 25% credit for pleas and three months off for diagnosed gambling addiction.",
+     "pdf_url": "https://www.thefa.com/-/media/files/thefaportal/governance-docs/discipline-cases/2023/the-fa-v-ivan-toney---23-may-2023.ashx",
+     "pdf_filename": "the-fa-v-ivan-toney---23-may-2023.pdf"
+    },
+    {
+     "case_id": "FA-128",
+     "label": "Sandro Tonali",
+     "sanction": "Two-month suspension suspended until the end of the 2024/25 season and a £20,000 fine",
+     "note": "Self-reported 50 bets while already serving a FIGC ban; the Commission suspended the sporting sanction on clear and compelling grounds.",
+     "pdf_url": "https://www.thefa.com/-/media/files/thefaportal/governance-docs/discipline-cases/2024/the-fa-v-sandro-tonali---2024.ashx",
+     "pdf_filename": "the-fa-v-sandro-tonali---2024.pdf"
+    },
+    {
+     "case_id": "FA-061",
+     "label": "Harry Toffolo",
+     "sanction": "Five-month suspension suspended and a total financial penalty of £20,956.22",
+     "note": "375 historic bets tied in large part to mental-health difficulties; the FA did not seek an immediate suspension.",
+     "pdf_url": "https://www.thefa.com/-/media/files/thefaportal/governance-docs/discipline-cases/2023/the-fa-v-harry-toffolo---14-september-2023.ashx",
+     "pdf_filename": "the-fa-v-harry-toffolo---14-september-2023.pdf"
+    },
+    {
+     "case_id": "FA-432",
+     "label": "Tom O'Connor",
+     "sanction": "£4,200 fine, no sporting sanction",
+     "note": "16 small-stake bets, one on his own team to win; the Commission found the conduct did not warrant a sporting sanction.",
+     "pdf_url": "https://www.thefa.com/-/media/files/thefaportal/governance-docs/discipline-cases/2025-26/the-fa-v-tom-oconnor.ashx",
+     "pdf_filename": "the-fa-v-tom-oconnor.pdf"
+    },
+    {
+     "case_id": "FA-404",
+     "label": "Kai Nugent",
+     "sanction": "£500 fine, no playing sanction",
+     "note": "140 bets over four seasons, but a first offence, and the Commission chose a financial penalty only.",
+     "pdf_url": "https://www.thefa.com/-/media/files/thefaportal/governance-docs/discipline-cases/2025-26/the-fa-v-kai-nugent---6-august-2026.ashx",
+     "pdf_filename": "the-fa-v-kai-nugent---6-august-2026.pdf"
+    }
+   ],
+   "fair_takeaway": "The E8 guidelines are ranges (0–6 months, 6 months–life), not a tariff, and Commissions are expressly told they may depart where a case has particular characteristics. Role, integrity risk and mitigation are therefore weighed case by case rather than tied to a fixed number of bets."
+  },
+  {
+   "insight_id": "I03",
+   "title": "Club E20 fines scale with tier: £6,000 at U15 level to £325,000 for Chelsea",
+   "metric_badge": "£6,000 → £325,000",
+   "summary": "For mass confrontations under E20.1, club fines in the archive run from thousands at youth level to a quarter of a million and beyond in the Premier League. The reasons tie the numbers to published tier-based maxima and prior-breach multipliers rather than to the melee alone.",
+   "evidence": [
+    {
+     "case_id": "FA-030",
+     "label": "West Ham United and Chelsea",
+     "sanction": "West Ham United £300,000; Chelsea £325,000",
+     "note": "Premier League clubs; the Commission noted an entry point of £125,000 and a £250,000 maximum, doubled for successive breaches.",
+     "pdf_url": "https://www.thefa.com/-/media/files/thefaportal/governance-docs/discipline-cases/2025-26/the-fa-v-chelsea-fc-and-west-ham-united-fc.ashx",
+     "pdf_filename": "the-fa-v-chelsea-fc-and-west-ham-united-fc.pdf"
+    },
+    {
+     "case_id": "FA-021",
+     "label": "Aston Villa and Brentford",
+     "sanction": "Aston Villa £225,000; Brentford £175,000",
+     "note": "Two Premier League clubs sanctioned together, with upward adjustments for aggravating features and downward credit for admission.",
+     "pdf_url": "https://www.thefa.com/-/media/files/thefaportal/governance-docs/discipline-cases/2024/the-fa-v-aston-villa-and-brentford-fc---3-january-2024.ashx",
+     "pdf_filename": "the-fa-v-aston-villa-and-brentford-fc---3-january-2024.pdf"
+    },
+    {
+     "case_id": "FA-338",
+     "label": "Sheffield United",
+     "sanction": "£120,000",
+     "note": "A Championship club; the Commission reasoned from a figure above £160,000 before credit for the admission, against a tier maximum of £50,000 multiplied by successive breaches.",
+     "pdf_url": "https://www.thefa.com/-/media/files/thefaportal/governance-docs/discipline-cases/2025/the-fa-v-sheffield-united-fc-and-bristol-city-fc---26-march-2025.ashx",
+     "pdf_filename": "the-fa-v-sheffield-united-fc-and-bristol-city-fc---26-march-2025.pdf"
+    },
+    {
+     "case_id": "FA-206",
+     "label": "Birmingham City",
+     "sanction": "£115,000",
+     "note": "A Championship club with multiple proven breaches in 12 months; the entry point had been multiplied.",
+     "pdf_url": "https://www.thefa.com/-/media/files/thefaportal/governance-docs/discipline-cases/2025-26/the-fa-v-birmingham-city-fc-and-hull-city-fc.ashx",
+     "pdf_filename": "the-fa-v-birmingham-city-fc-and-hull-city-fc.pdf"
+    },
+    {
+     "case_id": "FA-248",
+     "label": "Fulham U15 and Crystal Palace U15",
+     "sanction": "Fulham U15 £6,000; Crystal Palace U15 £9,000",
+     "note": "Youth cases: the Commission divided the first-team standard penalty by four and then adjusted for disciplinary record.",
+     "pdf_url": "https://www.thefa.com/-/media/files/thefaportal/governance-docs/discipline-cases/2025-26/the-fa-v-fulham-fc-u15s-and-crystal-palace-fc-u15s-10-june-2026.ashx",
+     "pdf_filename": "the-fa-v-fulham-fc-u15s-and-crystal-palace-fc-u15s-10-june-2026.pdf"
+    }
+   ],
+   "fair_takeaway": "The guidelines set maxima by level (Premier League £250,000, Championship £50,000, League One £25,000) and require each successive non-standard breach in 12 months to double and then treble the entry point. A £325,000 fine is therefore a function of tier and record, not a finding that the confrontation was proportionately worse than a £6,000 U15 case."
+  },
+  {
+   "insight_id": "I04",
+   "title": "Appeal Boards intervene at the margins: 20–25% cuts where mitigation was mishandled",
+   "metric_badge": "Up to 25% cut",
+   "summary": "Appeals are reviews, not rehearings, but the archive shows Appeal Boards reducing sanctions where the first-instance Commission double-counted aggravating features or failed to credit admissions. One FA appeal went the other way and restored a suspended sanction.",
+   "evidence": [
+    {
+     "case_id": "FA-143",
+     "label": "Aston Villa",
+     "sanction": "£225,000 reduced to £180,000",
+     "note": "The Appeal Board found double counting of aggravating features and that a 10% discount for acknowledged mitigation was unreasonable; it substituted a 25% reduction.",
+     "pdf_url": "https://www.thefa.com/-/media/files/thefaportal/governance-docs/discipline-cases/2024/aston-villa-fc-v-the-fa---appeal-board---24-january-2024.ashx",
+     "pdf_filename": "aston-villa-fc-v-the-fa---appeal-board---24-january-2024.pdf"
+    },
+    {
+     "case_id": "FA-144",
+     "label": "Chelsea",
+     "sanction": "£325,000 set aside; £250,000 substituted",
+     "note": "The Appeal Board found the Commission had not properly analysed the gravity of the conduct and had given inconsistent credit compared with West Ham.",
+     "pdf_url": "https://www.thefa.com/-/media/files/thefaportal/governance-docs/discipline-cases/2025-26/chelsea-fc-v-the-fa---appeal-board.ashx",
+     "pdf_filename": "chelsea-fc-v-the-fa---appeal-board.pdf"
+    },
+    {
+     "case_id": "FA-180",
+     "label": "Darren Fletcher",
+     "sanction": "Three-match extended touchline suspension reduced to two; £7,500 fine reduced to £6,000",
+     "note": "The Appeal Board held the Commission wrongly said there was no mitigation beyond a good record, ignoring the early admission and apology.",
+     "pdf_url": "https://www.thefa.com/-/media/files/thefaportal/governance-docs/discipline-cases/2024/darren-fletcher-v-the-fa---appeal-board---22-november-2024.ashx",
+     "pdf_filename": "darren-fletcher-v-the-fa---appeal-board---22-november-2024.pdf"
+    },
+    {
+     "case_id": "FA-334",
+     "label": "Samuel Barnes",
+     "sanction": "£250 fine and two-match suspension (both suspended) replaced by a £500 fine and an immediate two-match suspension",
+     "note": "The FA's appeal succeeded: the Appeal Board found the 'Woking question' finding had applied the wrong standard of proof and that suspending the sanction could not stand.",
+     "pdf_url": "https://www.thefa.com/-/media/files/thefaportal/governance-docs/discipline-cases/2025-26/the-fa-v-samuel-barnes---appeal-board---1-may-2026.ashx",
+     "pdf_filename": "the-fa-v-samuel-barnes---appeal-board---1-may-2026.pdf"
+    },
+    {
+     "case_id": "FA-185",
+     "label": "Sanwal Hussain",
+     "sanction": "530-day suspension varied to 455 days",
+     "note": "The majority treated the first-instance ban as excessive for a first offence.",
+     "pdf_url": "https://www.thefa.com/-/media/files/thefaportal/governance-docs/discipline-cases/2025/sanwal-hussain-v-berks-bucks-fa-appeal-board-16-january-2025.ashx",
+     "pdf_filename": "sanwal-hussain-v-berks-bucks-fa-appeal-board-16-january-2025.pdf"
+    }
+   ],
+   "fair_takeaway": "The Appeal Board will not simply substitute its own view; it examines both the route to the decision and the decision itself. Where the route was flawed, it can recalculate the penalty, which is why corrections cluster around process errors such as double counting or missing credit rather than a raw disagreement about severity."
+  },
+  {
+   "insight_id": "I05",
+   "title": "Repeat club offenders: fines escalate from £7,500 to £180,000",
+   "metric_badge": "£7.5k → £180k; £12.5k → £115k",
+   "summary": "When the same club reappears under E20.1, the fines climb steeply: Sheffield United from £7,500 to £180,000, Birmingham City from £12,500 to £115,000. The reasons repeatedly state that earlier penalties did not deter the behaviour.",
+   "evidence": [
+    {
+     "case_id": "FA-337",
+     "label": "Sheffield United (2022)",
+     "sanction": "£7,500",
+     "note": "A surrounding-a-referee case, denied and then found proven, dealt with under Standard Penalty 2.",
+     "pdf_url": "https://www.thefa.com/-/media/files/thefaportal/governance-docs/discipline-cases/2022/the-fa-v-sheffield-united-fc---1-november-2022.ashx",
+     "pdf_filename": "the-fa-v-sheffield-united-fc---1-november-2022.pdf"
+    },
+    {
+     "case_id": "FA-338",
+     "label": "Sheffield United (2025)",
+     "sanction": "£120,000",
+     "note": "A mass confrontation; the Commission noted a twelfth incident in five seasons and reduced from above £160,000 for the admission.",
+     "pdf_url": "https://www.thefa.com/-/media/files/thefaportal/governance-docs/discipline-cases/2025/the-fa-v-sheffield-united-fc-and-bristol-city-fc---26-march-2025.ashx",
+     "pdf_filename": "the-fa-v-sheffield-united-fc-and-bristol-city-fc---26-march-2025.pdf"
+    },
+    {
+     "case_id": "FA-321",
+     "label": "Sheffield United (May 2025)",
+     "sanction": "£180,000",
+     "note": "Weeks later, the Commission noted seven proven E20 breaches in the current and five preceding seasons and a significant disciplinary history.",
+     "pdf_url": "https://www.thefa.com/-/media/files/thefaportal/governance-docs/discipline-cases/2025/the-fa-v-plymouth-argyle-fc-and-sheffield-united-fc---8-may-2025.ashx",
+     "pdf_filename": "the-fa-v-plymouth-argyle-fc-and-sheffield-united-fc---8-may-2025.pdf"
+    },
+    {
+     "case_id": "FA-204",
+     "label": "Birmingham City (March 2025)",
+     "sanction": "£12,500",
+     "note": "The Commission found the third offence in quick succession merited a considerable increase over the Standard Penalties and earlier fines.",
+     "pdf_url": "https://www.thefa.com/-/media/files/thefaportal/governance-docs/discipline-cases/2025/the-fa-v-birmingham-city-fc---18-march-2025.ashx",
+     "pdf_filename": "the-fa-v-birmingham-city-fc---18-march-2025.pdf"
+    },
+    {
+     "case_id": "FA-206",
+     "label": "Birmingham City (November 2025)",
+     "sanction": "£115,000",
+     "note": "A fifth breach in a year; the Commission described a consistent failing by the club to control its players.",
+     "pdf_url": "https://www.thefa.com/-/media/files/thefaportal/governance-docs/discipline-cases/2025-26/the-fa-v-birmingham-city-fc-and-hull-city-fc.ashx",
+     "pdf_filename": "the-fa-v-birmingham-city-fc-and-hull-city-fc.pdf"
+    }
+   ],
+   "fair_takeaway": "The published guidance requires the maximum fine and entry point to double and then treble for each successive non-standard E20 breach within 12 months. Commissions also treat recidivism as aggravating in its own right, so the same underlying misconduct becomes progressively more expensive."
+  }
+ ]
+}

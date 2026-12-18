@@ -1,0 +1,18 @@
+{
+ "http_status": 200,
+ "content": "{\n  \"cited_cases\": [\n    {\n      \"case_id\": \"FA-091\",\n      \"player_or_club\": \"Manchester City FC\",\n      \"ban\": \"None (fine only)\",\n      \"fine\": \"£120,000\",\n      \"verbatim_quote\": \"Although the Commission were not persuaded by the submissions put forward by Manchester City in mitigation, they did credit the early acceptance of the Charge in mitigation, and accordingly applied a 20% reduction to the starting point.\"\n    },\n    {\n      \"case_id\": \"FA-094\",\n      \"player_or_club\": \"Manchester United FC\",\n      \"ban\": \"None (fine only)\",\n      \"fine\": \"£37,000\",\n      \"verbatim_quote\": \"However, the Commission were mindful that a mitigating factor is admission of the Charge at the earliest opportunity and accordingly, Manchester United should be credited with a downward adjustment of £3,000 for this admission.\"\n    },\n    {\n      \"case_id\": \"FA-095\",\n      \"player_or_club\": \"Manchester United FC\",\n      \"ban\": \"None (fine only)\",\n      \"fine\": \"£65,000\",\n      \"verbatim_quote\": \"However, the Commission were mindful that a mitigating factor is admission of the Charge at the earliest opportunity and accordingly, Manchester United should be credited with a modest downward adjustment to the sanction starting point.\"\n    },\n    {\n      \"case_id\": \"FA-096\",\n      \"player_or_club\": \"Manchester United FC\",\n      \"ban\": \"None (fine only)\",\n      \"fine\": \"£45,000\",\n      \"verbatim_quote\": \"They credited Manchester United with a 10% discount to the penalty to account for mitigating factors. Accordingly, the Commission imposed a fine of £45,000 on Manchester United.\"\n    }\n  ],\n  \"comparison_summary\": \"Among the cited standalone E20 cases, the highest fine was £120,000 imposed on Manchester City in FA-091. The Manchester United standalone cases against Chelsea, Newcastle and Fulham attracted fines of £37,000, £45,000 and £65,000 respectively, all as fine-only sanctions.\"\n}",
+ "usage": {
+  "prompt_tokens": 1551946,
+  "completion_tokens": 6774,
+  "total_tokens": 1558720,
+  "prompt_tokens_details": {
+   "cached_tokens": 1551872
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6320
+  }
+ },
+ "finish_reason": "stop",
+ "seconds": 90.8,
+ "first_content_s": 86.93
+}

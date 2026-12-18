@@ -1,0 +1,18 @@
+{
+ "http_status": 200,
+ "content": "{\n  \"cited_cases\": [\n    {\n      \"case_id\": \"FA-063\",\n      \"player_or_club\": \"Ivan Toney\",\n      \"ban\": \"8 months suspension from all football and football-related activity, from 17 May 2023 to 11.59 pm on 16 January 2024 (not suspended; he may train with his team from 17 September 2023)\",\n      \"fine\": \"£50,000 (plus the Commission’s costs, in a sum to be confirmed by The FA)\",\n      \"verbatim_quote\": \"The period of suspension from all football and football-related activity is of 8 months from (and including) 17 May 2023 until 11.59 pm on 16 January 2024.\"\n    },\n    {\n      \"case_id\": \"FA-128\",\n      \"player_or_club\": \"Sandro Tonali\",\n      \"ban\": \"2 months suspension from all football and football-related activity, suspended in full until the conclusion of the 2024/25 English football season\",\n      \"fine\": \"£20,000\",\n      \"verbatim_quote\": \"Provided that ST does not commit any further breach(es) of the FA Betting Rules during the suspension period, he will not serve any part of the 2 month suspension.\"\n    },\n    {\n      \"case_id\": \"FA-061\",\n      \"player_or_club\": \"Harry Toffolo\",\n      \"ban\": \"5 months suspension from all football and football-related activity, suspended in full for the duration of the 2023/2024 and 2024/2025 seasons\",\n      \"fine\": \"£20,956.22 (a £20,000 fine plus £956.22 representing the profit made from his bets)\",\n      \"verbatim_quote\": \"In our view it is inappropriate i) That HT should be seen as in any way profiting from his breaches of the FA Betting Rules, and so ii) That HT should not retain that profit. That profit totalled £956.22\"\n    }\n  ],\n  \"comparison_summary\": \"All three are FA Rule E8 betting cases, but only Toney’s sanction was immediate: an 8-month suspension plus a £50,000 fine (FA-063), with the Commission finding no clear and compelling reason to suspend it. In contrast, Tonali’s 2-month suspension with a £20,000 fine (FA-128) and Toffolo’s 5-month suspension with a £20,956.22 financial penalty (FA-061) were each suspended in full, the Commissions finding clear and compelling reasons to do so. The spread of outcomes reflects the case-specific aggravating and mitigating features identified in each document, including concealment and use of third parties in Toney’s case, and the self-referral, personal mitigation and gambling-related evidence in the other two.\"\n}",
+ "usage": {
+  "prompt_tokens": 1551933,
+  "completion_tokens": 5245,
+  "total_tokens": 1557178,
+  "prompt_tokens_details": {
+   "cached_tokens": 1551616
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4629
+  }
+ },
+ "finish_reason": "stop",
+ "seconds": 67.21,
+ "first_content_s": 61.29
+}

@@ -1,0 +1,18 @@
+{
+ "http_status": 200,
+ "content": "{\n  \"cited_cases\": [\n    {\n      \"case_id\": \"FA-136\",\n      \"player_or_club\": \"Virgil van Dijk\",\n      \"ban\": \"1 match\",\n      \"fine\": \"£100,000\",\n      \"verbatim_quote\": \"VvD is immediately suspended from all domestic club football until such time as LFC has completed 1 [one] Category 1 First Team Competitive Match in an approved competition.\"\n    },\n    {\n      \"case_id\": \"FA-036\",\n      \"player_or_club\": \"Cristian Romero\",\n      \"ban\": \"one match\",\n      \"fine\": \"£50,000\",\n      \"verbatim_quote\": \"Consequently, it was deemed appropriate to reduce the suspension to one match, effective immediately, and to lower the fine to £50,000.\"\n    },\n    {\n      \"case_id\": \"FA-117\",\n      \"player_or_club\": \"Pedro Neto\",\n      \"ban\": \"one-match ban\",\n      \"fine\": \"£70,000\",\n      \"verbatim_quote\": \"It was minded to impose a fine of £100,000 to reflect the seriousness with which it viewed the case, but having taken into account the mitigating factors identified above, it decided to reduce the fine to £70,000.\"\n    }\n  ],\n  \"comparison_summary\": \"All three players received a one-match sporting sanction under FA Rule E3.1, but the financial penalties differed. Van Dijk received the highest fine at £100,000 (FA-136), followed by Neto at £70,000 (FA-117) and Romero at £50,000 (FA-036).\"\n}",
+ "usage": {
+  "prompt_tokens": 1551956,
+  "completion_tokens": 3374,
+  "total_tokens": 1555330,
+  "prompt_tokens_details": {
+   "cached_tokens": 1551872
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3016
+  }
+ },
+ "finish_reason": "stop",
+ "seconds": 46.11,
+ "first_content_s": 43.96
+}

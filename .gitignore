@@ -1,0 +1,15 @@
+# Large source data (rebuilt by download.py / pdftotext / build_savant_corpus.py)
+data/pdfs/
+data/extracted/
+data/savant_corpus.txt
+
+# Python
+__pycache__/
+*.pyc
+
+# Temporary video work files (raw recordings, frame sequences, segments, audio stems)
+media/video_work/
+*.webm
+
+# OS / editor noise
+.DS_Store

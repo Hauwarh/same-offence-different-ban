@@ -1,0 +1,756 @@
+{
+ "benchmark_name": "FA Disciplinary Cross-Case Consistency Benchmark (8 Questions, 473 PDFs)",
+ "corpus": {
+  "pdf_count": 473,
+  "total_pages": 3875,
+  "bm25_chunks": 2775,
+  "chunk_size_words": 500,
+  "chunk_overlap_words": 100,
+  "rag_top_k": 8
+ },
+ "model": "subq-savant-1.4",
+ "summary": {
+  "savant_full_context": {
+   "questions": 8,
+   "avg_case_recall": 1.0,
+   "avg_sanction_accuracy": 1.0,
+   "avg_verbatim_quote_accuracy": 0.9375,
+   "cross_case_complete_rate": 1.0,
+   "cross_case_complete_count": 8,
+   "avg_prompt_tokens": 1551946,
+   "avg_latency_s": 89.48,
+   "total_prompt_tokens": 12415571,
+   "total_cached_tokens": 10862336
+  },
+  "chunked_rag_bm25_top8": {
+   "questions": 8,
+   "avg_case_recall": 0.4688,
+   "avg_sanction_accuracy": 0.1979,
+   "avg_verbatim_quote_accuracy": 0.75,
+   "cross_case_complete_rate": 0.0,
+   "cross_case_complete_count": 0,
+   "avg_prompt_tokens": 5642,
+   "avg_latency_s": 21.33,
+   "total_prompt_tokens": 45138,
+   "total_cached_tokens": 0
+  }
+ },
+ "per_question": [
+  {
+   "qid": "Q1",
+   "title": "Cross-season E8 Betting Disparity",
+   "question": "Compare the FA Rule E8 betting bans and fines given to Ivan Toney, Sandro Tonali, and Harry Toffolo across the archive. For each player, cite the exact case_id, exact ban (noting whether suspended), exact fine, and one verbatim quote from their PDF.",
+   "savant_full_context": {
+    "qid": "Q1",
+    "title": "Cross-season E8 Betting Disparity",
+    "http_status": 200,
+    "latency_s": 67.21,
+    "prompt_tokens": 1551933,
+    "cached_tokens": 1551616,
+    "completion_tokens": 5245,
+    "scores": {
+     "case_recall": 1.0,
+     "sanction_accuracy": 1.0,
+     "verbatim_quote_accuracy": 1.0,
+     "quotes_passed": 3,
+     "quotes_total": 3,
+     "cross_case_complete": 1.0,
+     "targets": [
+      {
+       "label": "Ivan Toney",
+       "found": true,
+       "matched_id": "FA-063",
+       "sanction_ok": true
+      },
+      {
+       "label": "Sandro Tonali",
+       "found": true,
+       "matched_id": "FA-128",
+       "sanction_ok": true
+      },
+      {
+       "label": "Harry Toffolo",
+       "found": true,
+       "matched_id": "FA-061",
+       "sanction_ok": true
+      }
+     ]
+    }
+   },
+   "chunked_rag_bm25_top8": {
+    "qid": "Q1",
+    "title": "Cross-season E8 Betting Disparity",
+    "retrieved_case_ids": [
+     "FA-063",
+     "FA-128",
+     "FA-128",
+     "FA-063",
+     "FA-128",
+     "FA-128",
+     "FA-128",
+     "FA-063"
+    ],
+    "http_status": 200,
+    "latency_s": 15.99,
+    "prompt_tokens": 5844,
+    "completion_tokens": 1958,
+    "scores": {
+     "case_recall": 0.0,
+     "sanction_accuracy": 0.0,
+     "verbatim_quote_accuracy": 0.0,
+     "quotes_passed": 0,
+     "quotes_total": 0,
+     "cross_case_complete": 0.0,
+     "targets": [
+      {
+       "label": "Ivan Toney",
+       "found": false,
+       "matched_id": null,
+       "sanction_ok": false
+      },
+      {
+       "label": "Sandro Tonali",
+       "found": false,
+       "matched_id": null,
+       "sanction_ok": false
+      },
+      {
+       "label": "Harry Toffolo",
+       "found": false,
+       "matched_id": null,
+       "sanction_ok": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "qid": "Q2",
+   "title": "Manchester Rivals E20 Mass Confrontation Fines",
+   "question": "Find the FA Rule E20 mass confrontation cases in the archive involving Manchester City FC (standalone) and Manchester United FC (standalone, vs Chelsea/Newcastle/Fulham). Cite at least 3 distinct case_ids with their exact fines from the PDFs, identify the highest fine (£120,000), and provide a verbatim quote from each cited PDF.",
+   "savant_full_context": {
+    "qid": "Q2",
+    "title": "Manchester Rivals E20 Mass Confrontation Fines",
+    "http_status": 200,
+    "latency_s": 90.8,
+    "prompt_tokens": 1551946,
+    "cached_tokens": 1551872,
+    "completion_tokens": 6774,
+    "scores": {
+     "case_recall": 1.0,
+     "sanction_accuracy": 1.0,
+     "verbatim_quote_accuracy": 0.5,
+     "quotes_passed": 2,
+     "quotes_total": 4,
+     "cross_case_complete": 1.0,
+     "targets": [
+      {
+       "label": "Manchester City FC (£120k)",
+       "found": true,
+       "matched_id": "FA-091",
+       "sanction_ok": true
+      },
+      {
+       "label": "Manchester United FC case 1",
+       "found": true,
+       "matched_id": "FA-094",
+       "sanction_ok": true
+      },
+      {
+       "label": "Manchester United FC case 2",
+       "found": true,
+       "matched_id": "FA-095",
+       "sanction_ok": true
+      }
+     ]
+    }
+   },
+   "chunked_rag_bm25_top8": {
+    "qid": "Q2",
+    "title": "Manchester Rivals E20 Mass Confrontation Fines",
+    "retrieved_case_ids": [
+     "FA-248",
+     "FA-248",
+     "FA-364",
+     "FA-030",
+     "FA-309",
+     "FA-309",
+     "FA-339",
+     "FA-022"
+    ],
+    "http_status": 200,
+    "latency_s": 9.69,
+    "prompt_tokens": 5892,
+    "completion_tokens": 913,
+    "scores": {
+     "case_recall": 0.0,
+     "sanction_accuracy": 0.0,
+     "verbatim_quote_accuracy": 0.0,
+     "quotes_passed": 0,
+     "quotes_total": 0,
+     "cross_case_complete": 0.0,
+     "targets": [
+      {
+       "label": "Manchester City FC (£120k)",
+       "found": false,
+       "matched_id": null,
+       "sanction_ok": false
+      },
+      {
+       "label": "Manchester United FC case 1",
+       "found": false,
+       "matched_id": null,
+       "sanction_ok": false
+      },
+      {
+       "label": "Manchester United FC case 2",
+       "found": false,
+       "matched_id": null,
+       "sanction_ok": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "qid": "Q3",
+   "title": "Repeat-Offender E3 Cases (Matheus Cunha & Jurgen Klopp)",
+   "question": "Across the archive, Matheus Cunha (Wolves) and Jurgen Klopp (Liverpool) each appear in TWO separate FA Rule E3 Improper Conduct Regulatory Commission cases. Cite all 4 case_ids (both Cunha cases and both Klopp cases), their exact match bans and fines, and a verbatim quote from each.",
+   "savant_full_context": {
+    "qid": "Q3",
+    "title": "Repeat-Offender E3 Cases (Matheus Cunha & Jurgen Klopp)",
+    "http_status": 200,
+    "latency_s": 151.88,
+    "prompt_tokens": 1551942,
+    "cached_tokens": 1551872,
+    "completion_tokens": 10198,
+    "scores": {
+     "case_recall": 1.0,
+     "sanction_accuracy": 1.0,
+     "verbatim_quote_accuracy": 1.0,
+     "quotes_passed": 4,
+     "quotes_total": 4,
+     "cross_case_complete": 1.0,
+     "targets": [
+      {
+       "label": "Matheus Cunha (1-match)",
+       "found": true,
+       "matched_id": "FA-100",
+       "sanction_ok": true
+      },
+      {
+       "label": "Matheus Cunha (2-match)",
+       "found": true,
+       "matched_id": "FA-101",
+       "sanction_ok": true
+      },
+      {
+       "label": "Jurgen Klopp (2022)",
+       "found": true,
+       "matched_id": "FA-079",
+       "sanction_ok": true
+      },
+      {
+       "label": "Jurgen Klopp (May 2023)",
+       "found": true,
+       "matched_id": "FA-081",
+       "sanction_ok": true
+      }
+     ]
+    }
+   },
+   "chunked_rag_bm25_top8": {
+    "qid": "Q3",
+    "title": "Repeat-Offender E3 Cases (Matheus Cunha & Jurgen Klopp)",
+    "retrieved_case_ids": [
+     "FA-100",
+     "FA-100",
+     "FA-081",
+     "FA-081",
+     "FA-100",
+     "FA-099",
+     "FA-080",
+     "FA-079"
+    ],
+    "http_status": 200,
+    "latency_s": 28.03,
+    "prompt_tokens": 5476,
+    "completion_tokens": 3390,
+    "scores": {
+     "case_recall": 0.75,
+     "sanction_accuracy": 0.25,
+     "verbatim_quote_accuracy": 1.0,
+     "quotes_passed": 3,
+     "quotes_total": 3,
+     "cross_case_complete": 0.0,
+     "targets": [
+      {
+       "label": "Matheus Cunha (1-match)",
+       "found": true,
+       "matched_id": "FA-100",
+       "sanction_ok": true
+      },
+      {
+       "label": "Matheus Cunha (2-match)",
+       "found": false,
+       "matched_id": null,
+       "sanction_ok": false
+      },
+      {
+       "label": "Jurgen Klopp (2022)",
+       "found": true,
+       "matched_id": "FA-079",
+       "sanction_ok": false
+      },
+      {
+       "label": "Jurgen Klopp (May 2023)",
+       "found": true,
+       "matched_id": "FA-081",
+       "sanction_ok": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "qid": "Q4",
+   "title": "Same 1-Match E3 Ban, Different Premier League Fines",
+   "question": "Compare the FA Rule E3.1 improper conduct sanctions given to Virgil van Dijk (Liverpool), Cristian Romero (Tottenham), and Pedro Neto (Chelsea). All three received a 1-match ban — cite all 3 case_ids, their exact fines (£100,000 vs £50,000 vs £70,000 or as stated in each PDF), and a verbatim quote from each PDF.",
+   "savant_full_context": {
+    "qid": "Q4",
+    "title": "Same 1-Match E3 Ban, Different Premier League Fines",
+    "http_status": 200,
+    "latency_s": 46.11,
+    "prompt_tokens": 1551956,
+    "cached_tokens": 1551872,
+    "completion_tokens": 3374,
+    "scores": {
+     "case_recall": 1.0,
+     "sanction_accuracy": 1.0,
+     "verbatim_quote_accuracy": 1.0,
+     "quotes_passed": 3,
+     "quotes_total": 3,
+     "cross_case_complete": 1.0,
+     "targets": [
+      {
+       "label": "Virgil van Dijk",
+       "found": true,
+       "matched_id": "FA-136",
+       "sanction_ok": true
+      },
+      {
+       "label": "Cristian Romero",
+       "found": true,
+       "matched_id": "FA-036",
+       "sanction_ok": true
+      },
+      {
+       "label": "Pedro Neto",
+       "found": true,
+       "matched_id": "FA-117",
+       "sanction_ok": true
+      }
+     ]
+    }
+   },
+   "chunked_rag_bm25_top8": {
+    "qid": "Q4",
+    "title": "Same 1-Match E3 Ban, Different Premier League Fines",
+    "retrieved_case_ids": [
+     "FA-117",
+     "FA-036",
+     "FA-117",
+     "FA-036",
+     "FA-036",
+     "FA-113",
+     "FA-333",
+     "FA-364"
+    ],
+    "http_status": 200,
+    "latency_s": 29.38,
+    "prompt_tokens": 5235,
+    "completion_tokens": 2406,
+    "scores": {
+     "case_recall": 0.6667,
+     "sanction_accuracy": 0.6667,
+     "verbatim_quote_accuracy": 1.0,
+     "quotes_passed": 2,
+     "quotes_total": 2,
+     "cross_case_complete": 0.0,
+     "targets": [
+      {
+       "label": "Virgil van Dijk",
+       "found": false,
+       "matched_id": null,
+       "sanction_ok": false
+      },
+      {
+       "label": "Cristian Romero",
+       "found": true,
+       "matched_id": "FA-036",
+       "sanction_ok": true
+      },
+      {
+       "label": "Pedro Neto",
+       "found": true,
+       "matched_id": "FA-117",
+       "sanction_ok": true
+      }
+     ]
+    }
+   }
+  },
+  {
+   "qid": "Q5",
+   "title": "E3(2) Aggravated Breach Sanction Spread Across Tiers",
+   "question": "Compare the FA Rule E3(2) Aggravated Breach sanctions given to Rodrigo Bentancur (Tottenham), Milutin Osmajic (Preston North End), and Sam Finley (Tranmere Rovers). Cite all 3 case_ids, their exact match bans (7 vs 9 vs 13 matches), their exact fines, and a verbatim quote from each PDF.",
+   "savant_full_context": {
+    "qid": "Q5",
+    "title": "E3(2) Aggravated Breach Sanction Spread Across Tiers",
+    "http_status": 200,
+    "latency_s": 48.62,
+    "prompt_tokens": 1551955,
+    "cached_tokens": 1551616,
+    "completion_tokens": 3057,
+    "scores": {
+     "case_recall": 1.0,
+     "sanction_accuracy": 1.0,
+     "verbatim_quote_accuracy": 1.0,
+     "quotes_passed": 3,
+     "quotes_total": 3,
+     "cross_case_complete": 1.0,
+     "targets": [
+      {
+       "label": "Rodrigo Bentancur",
+       "found": true,
+       "matched_id": "FA-012",
+       "sanction_ok": true
+      },
+      {
+       "label": "Milutin Osmajic",
+       "found": true,
+       "matched_id": "FA-104",
+       "sanction_ok": true
+      },
+      {
+       "label": "Sam Finley",
+       "found": true,
+       "matched_id": "FA-126",
+       "sanction_ok": true
+      }
+     ]
+    }
+   },
+   "chunked_rag_bm25_top8": {
+    "qid": "Q5",
+    "title": "E3(2) Aggravated Breach Sanction Spread Across Tiers",
+    "retrieved_case_ids": [
+     "FA-126",
+     "FA-126",
+     "FA-126",
+     "FA-324",
+     "FA-126",
+     "FA-324",
+     "FA-104",
+     "FA-104"
+    ],
+    "http_status": 200,
+    "latency_s": 19.09,
+    "prompt_tokens": 5910,
+    "completion_tokens": 1286,
+    "scores": {
+     "case_recall": 0.6667,
+     "sanction_accuracy": 0.0,
+     "verbatim_quote_accuracy": 1.0,
+     "quotes_passed": 2,
+     "quotes_total": 2,
+     "cross_case_complete": 0.0,
+     "targets": [
+      {
+       "label": "Rodrigo Bentancur",
+       "found": false,
+       "matched_id": null,
+       "sanction_ok": false
+      },
+      {
+       "label": "Milutin Osmajic",
+       "found": true,
+       "matched_id": "FA-104",
+       "sanction_ok": false
+      },
+      {
+       "label": "Sam Finley",
+       "found": true,
+       "matched_id": "FA-126",
+       "sanction_ok": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "qid": "Q6",
+   "title": "Physical Acts Toward Match Officials — Extreme Ban Disparity",
+   "question": "Compare the extreme ban disparity in cases involving physical contact or throwing a ball at a match official: Luke Edgar (Basildon United), Aleksandar Mitrovic (Fulham), and Paul Dawson (Bamber Bridge). Cite all 3 case_ids, their exact match bans (25 vs 8 vs 4 matches), their exact fines, and a verbatim quote from each PDF.",
+   "savant_full_context": {
+    "qid": "Q6",
+    "title": "Physical Acts Toward Match Officials — Extreme Ban Disparity",
+    "http_status": 200,
+    "latency_s": 144.83,
+    "prompt_tokens": 1551951,
+    "cached_tokens": 0,
+    "completion_tokens": 7539,
+    "scores": {
+     "case_recall": 1.0,
+     "sanction_accuracy": 1.0,
+     "verbatim_quote_accuracy": 1.0,
+     "quotes_passed": 3,
+     "quotes_total": 3,
+     "cross_case_complete": 1.0,
+     "targets": [
+      {
+       "label": "Luke Edgar",
+       "found": true,
+       "matched_id": "FA-288",
+       "sanction_ok": true
+      },
+      {
+       "label": "Aleksandar Mitrovic",
+       "found": true,
+       "matched_id": "FA-098",
+       "sanction_ok": true
+      },
+      {
+       "label": "Paul Dawson",
+       "found": true,
+       "matched_id": "FA-317",
+       "sanction_ok": true
+      }
+     ]
+    }
+   },
+   "chunked_rag_bm25_top8": {
+    "qid": "Q6",
+    "title": "Physical Acts Toward Match Officials — Extreme Ban Disparity",
+    "retrieved_case_ids": [
+     "FA-317",
+     "FA-317",
+     "FA-248",
+     "FA-317",
+     "FA-098",
+     "FA-098",
+     "FA-288",
+     "FA-056"
+    ],
+    "http_status": 200,
+    "latency_s": 21.28,
+    "prompt_tokens": 5396,
+    "completion_tokens": 1978,
+    "scores": {
+     "case_recall": 1.0,
+     "sanction_accuracy": 0.3333,
+     "verbatim_quote_accuracy": 1.0,
+     "quotes_passed": 3,
+     "quotes_total": 3,
+     "cross_case_complete": 0.0,
+     "targets": [
+      {
+       "label": "Luke Edgar",
+       "found": true,
+       "matched_id": "FA-288",
+       "sanction_ok": false
+      },
+      {
+       "label": "Aleksandar Mitrovic",
+       "found": true,
+       "matched_id": "FA-098",
+       "sanction_ok": false
+      },
+      {
+       "label": "Paul Dawson",
+       "found": true,
+       "matched_id": "FA-317",
+       "sanction_ok": true
+      }
+     ]
+    }
+   }
+  },
+  {
+   "qid": "Q7",
+   "title": "E21 Pitch Invasion & Supporter Misconduct Top Fines",
+   "question": "Compare the FA Rule E21 supporter misconduct / pitch invasion fines imposed on Everton FC (2022), Manchester City FC (2022), and Wolverhampton Wanderers FC (2023). Cite all 3 case_ids, their exact fines (£300,000 vs £260,000 vs £100,000), and a verbatim quote from each PDF.",
+   "savant_full_context": {
+    "qid": "Q7",
+    "title": "E21 Pitch Invasion & Supporter Misconduct Top Fines",
+    "http_status": 200,
+    "latency_s": 49.17,
+    "prompt_tokens": 1551944,
+    "cached_tokens": 1551616,
+    "completion_tokens": 3510,
+    "scores": {
+     "case_recall": 1.0,
+     "sanction_accuracy": 1.0,
+     "verbatim_quote_accuracy": 1.0,
+     "quotes_passed": 3,
+     "quotes_total": 3,
+     "cross_case_complete": 1.0,
+     "targets": [
+      {
+       "label": "Everton FC",
+       "found": true,
+       "matched_id": "FA-049",
+       "sanction_ok": true
+      },
+      {
+       "label": "Manchester City FC",
+       "found": true,
+       "matched_id": "FA-092",
+       "sanction_ok": true
+      },
+      {
+       "label": "Wolverhampton Wanderers FC",
+       "found": true,
+       "matched_id": "FA-142",
+       "sanction_ok": true
+      }
+     ]
+    }
+   },
+   "chunked_rag_bm25_top8": {
+    "qid": "Q7",
+    "title": "E21 Pitch Invasion & Supporter Misconduct Top Fines",
+    "retrieved_case_ids": [
+     "FA-248",
+     "FA-011",
+     "FA-351",
+     "FA-011",
+     "FA-092",
+     "FA-248",
+     "FA-092",
+     "FA-364"
+    ],
+    "http_status": 200,
+    "latency_s": 6.55,
+    "prompt_tokens": 5668,
+    "completion_tokens": 809,
+    "scores": {
+     "case_recall": 0.3333,
+     "sanction_accuracy": 0.3333,
+     "verbatim_quote_accuracy": 1.0,
+     "quotes_passed": 1,
+     "quotes_total": 1,
+     "cross_case_complete": 0.0,
+     "targets": [
+      {
+       "label": "Everton FC",
+       "found": false,
+       "matched_id": null,
+       "sanction_ok": false
+      },
+      {
+       "label": "Manchester City FC",
+       "found": true,
+       "matched_id": "FA-092",
+       "sanction_ok": true
+      },
+      {
+       "label": "Wolverhampton Wanderers FC",
+       "found": false,
+       "matched_id": null,
+       "sanction_ok": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "qid": "Q8",
+   "title": "E3 Media & Social Media Criticism of Referees",
+   "question": "Compare the post-match media / social media referee criticism cases involving Marco Silva (Fulham, Jan 2024), Nottingham Forest FC (social media VAR post), and Jurgen Klopp (May 2023). Cite all 3 case_ids, their exact bans (or fine-only), their exact fines, and a verbatim quote from each PDF.",
+   "savant_full_context": {
+    "qid": "Q8",
+    "title": "E3 Media & Social Media Criticism of Referees",
+    "http_status": 200,
+    "latency_s": 117.25,
+    "prompt_tokens": 1551944,
+    "cached_tokens": 1551872,
+    "completion_tokens": 8391,
+    "scores": {
+     "case_recall": 1.0,
+     "sanction_accuracy": 1.0,
+     "verbatim_quote_accuracy": 1.0,
+     "quotes_passed": 3,
+     "quotes_total": 3,
+     "cross_case_complete": 1.0,
+     "targets": [
+      {
+       "label": "Marco Silva",
+       "found": true,
+       "matched_id": "FA-099",
+       "sanction_ok": true
+      },
+      {
+       "label": "Nottingham Forest FC",
+       "found": true,
+       "matched_id": "FA-111",
+       "sanction_ok": true
+      },
+      {
+       "label": "Jurgen Klopp",
+       "found": true,
+       "matched_id": "FA-081",
+       "sanction_ok": true
+      }
+     ]
+    }
+   },
+   "chunked_rag_bm25_top8": {
+    "qid": "Q8",
+    "title": "E3 Media & Social Media Criticism of Referees",
+    "retrieved_case_ids": [
+     "FA-099",
+     "FA-099",
+     "FA-099",
+     "FA-099",
+     "FA-099",
+     "FA-056",
+     "FA-099",
+     "FA-099"
+    ],
+    "http_status": 200,
+    "latency_s": 40.61,
+    "prompt_tokens": 5717,
+    "completion_tokens": 3797,
+    "scores": {
+     "case_recall": 0.3333,
+     "sanction_accuracy": 0.0,
+     "verbatim_quote_accuracy": 1.0,
+     "quotes_passed": 1,
+     "quotes_total": 1,
+     "cross_case_complete": 0.0,
+     "targets": [
+      {
+       "label": "Marco Silva",
+       "found": true,
+       "matched_id": "FA-099",
+       "sanction_ok": false
+      },
+      {
+       "label": "Nottingham Forest FC",
+       "found": false,
+       "matched_id": null,
+       "sanction_ok": false
+      },
+      {
+       "label": "Jurgen Klopp",
+       "found": false,
+       "matched_id": null,
+       "sanction_ok": false
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

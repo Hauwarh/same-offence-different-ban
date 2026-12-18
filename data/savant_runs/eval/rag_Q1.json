@@ -1,0 +1,30 @@
+{
+ "retrieved_ids": [
+  "FA-063",
+  "FA-128",
+  "FA-128",
+  "FA-063",
+  "FA-128",
+  "FA-128",
+  "FA-128",
+  "FA-063"
+ ],
+ "response": {
+  "http_status": 200,
+  "content": "{\n  \"cited_cases\": [],\n  \"comparison_summary\": \"The retrieved chunks do not contain the final FA Rule E8 bans or fines for Ivan Toney, Sandro Tonali, or Harry Toffolo, so an exact comparison cannot be made from the provided documents. Toney's document discusses 232 admitted E8 breaches, Tonali's discusses the charges and submissions including an existing FIGC suspension, and Toffolo appears only as a precedent cited within Tonali's submissions.\"\n}",
+  "usage": {
+   "prompt_tokens": 5844,
+   "completion_tokens": 1958,
+   "total_tokens": 7802,
+   "prompt_tokens_details": {
+    "cached_tokens": 5760
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1850
+   }
+  },
+  "finish_reason": "stop",
+  "seconds": 15.99,
+  "first_content_s": 15.11
+ }
+}

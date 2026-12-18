@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#070B12">
+<title>Same Offence, Different Ban · VAR Review Room</title>
+<meta name="description" content="A VAR review room for English FA disciplinary consistency: 473 FA Written Reasons read together by SubQ Savant, with verbatim PDF receipts.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='4' y='2' width='11' height='16' rx='2' fill='%23FACC15' transform='rotate(-8 9 10)'/%3E%3Crect x='17' y='12' width='11' height='16' rx='2' fill='%23EF4444' transform='rotate(8 22 20)'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<div class="flood" aria-hidden="true"></div>
+<div class="pitch-lines" aria-hidden="true"></div>
+
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-cards" aria-hidden="true"><i class="card card-y"></i><i class="card card-r"></i></span>
+    <span class="brand-text"><b>SAME OFFENCE,</b> <em>DIFFERENT BAN</em></span>
+  </div>
+  <nav class="nav" id="nav" aria-label="Main">
+    <button class="nav-btn is-active" data-view="matchups"><span class="nav-n">01</span>Head-to-Head</button>
+    <button class="nav-btn" data-view="panel"><span class="nav-n">02</span>You Be the Panel</button>
+    <button class="nav-btn" data-view="precedents"><span class="nav-n">03</span>Precedent Explorer</button>
+    <button class="nav-btn" data-view="scorecard"><span class="nav-n">04</span>Savant vs RAG</button>
+  </nav>
+</header>
+
+<div class="statusbar" id="statusbar"><span class="live-dot"></span><span id="statusText">VAR REVIEW ROOM · LOADING FA RULINGS…</span></div>
+
+<main id="app" aria-live="polite">
+  <div class="loading">Loading the FA Written Reasons archive…</div>
+</main>
+
+<footer class="foot">
+  <p>Source: The FA's published <a href="https://www.thefa.com/football-rules-governance/discipline/written-reasons" target="_blank" rel="noopener">Written Reasons</a> (seasons 2021-22 to 2026-27). Every quote shown is checked word-for-word against the extracted PDF text. Sanctions are taken from each written decision. Differences between cases are explained using the reasons the FA panels themselves gave; a different ban is not, by itself, evidence of unfairness.</p>
+  <p class="foot-mono">Analysis by SubQ Savant (subq-savant-1.4) long context · Retrieval baseline: BM25 top-8 chunks · Built by Hauwa Ibrahim</p>
+</footer>
+
+<div class="toast" id="toast" role="status"></div>
+<script src="./app.js"></script>
+</body>
+</html>

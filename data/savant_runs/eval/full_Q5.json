@@ -1,0 +1,18 @@
+{
+ "http_status": 200,
+ "content": "{\n  \"cited_cases\": [\n    {\n      \"case_id\": \"FA-012\",\n      \"player_or_club\": \"Rodrigo Bentancur (Tottenham Hotspur FC)\",\n      \"ban\": \"7 matches\",\n      \"fine\": \"£100,000\",\n      \"verbatim_quote\": \"Once it is accepted that (i) less serious cases can be envisaged and (ii) the suspension must fall within the range of 6 to 12 matches, we consider that the Commission’s assessment cannot be faulted.\"\n    },\n    {\n      \"case_id\": \"FA-104\",\n      \"player_or_club\": \"Milutin Osmajić (Preston North End FC)\",\n      \"ban\": \"9 matches\",\n      \"fine\": \"£21,000\",\n      \"verbatim_quote\": \"Balancing all of those matters we consider the appropriate period of suspension is for a period of 9 matches.\"\n    },\n    {\n      \"case_id\": \"FA-126\",\n      \"player_or_club\": \"Sam Finley (Tranmere Rovers FC)\",\n      \"ban\": \"13 matches\",\n      \"fine\": \"£2,000\",\n      \"verbatim_quote\": \"SF is Immediately suspended from all domestic club football, excluding Friendly Matches, until such time as his Club completes thirteen (13) First Team Competitive Matches in approved competitions.\"\n    }\n  ],\n  \"comparison_summary\": \"All three are Aggravated Breach (Rule E3.2) cases, yet the bans escalate from 7 matches (Bentancur) to 9 (Osmajic) to 13 (Finley), with fines of £100,000, £21,000 and £2,000 respectively. Bentancur’s 7 matches fell towards the lower end of the 6–12 guideline range, reflecting a single offensive remark, genuine remorse and a clean record, whereas Osmajic’s 9 matches reflected an intentionally racist act made in public and a recent 8-match ban for biting. Finley’s 13 matches reflected a third aggravated breach, including repeated use of the same homophobic word for which he had already been sanctioned, notwithstanding mitigation such as a single use of the word, his admission and his anger-management work.\"\n}",
+ "usage": {
+  "prompt_tokens": 1551955,
+  "completion_tokens": 3057,
+  "total_tokens": 1555012,
+  "prompt_tokens_details": {
+   "cached_tokens": 1551616
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2572
+  }
+ },
+ "finish_reason": "stop",
+ "seconds": 48.62,
+ "first_content_s": 43.41
+}

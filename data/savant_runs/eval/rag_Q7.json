@@ -1,0 +1,30 @@
+{
+ "retrieved_ids": [
+  "FA-248",
+  "FA-011",
+  "FA-351",
+  "FA-011",
+  "FA-092",
+  "FA-248",
+  "FA-092",
+  "FA-364"
+ ],
+ "response": {
+  "http_status": 200,
+  "content": "{\n  \"cited_cases\": [\n    {\n      \"case_id\": \"FA-092\",\n      \"player_or_club\": \"Manchester City FC\",\n      \"ban\": \"None (fine only)\",\n      \"fine\": \"£260,000\",\n      \"verbatim_quote\": \"Taking that mitigation into account, we concluded that it was appropriate to reduce the fine to £260,000.\"\n    }\n  ],\n  \"comparison_summary\": \"Only the Manchester City FC decision (FA-092, 6 October 2022) is present in the provided documents, where the Commission set a £400,000 starting point and imposed a mitigated fine of £260,000 for the Rule E20 supporter misconduct. Everton FC's £300,000 fine is merely referred to in passing within FA-011, and no Wolverhampton Wanderers (2023) decision appears anywhere in the retrieved chunks, so their case_ids and verbatim quotes cannot be cited and a full three-way comparison cannot be made from these documents.\"\n}",
+  "usage": {
+   "prompt_tokens": 5668,
+   "completion_tokens": 809,
+   "total_tokens": 6477,
+   "prompt_tokens_details": {
+    "cached_tokens": 5632
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 596
+   }
+  },
+  "finish_reason": "stop",
+  "seconds": 6.55,
+  "first_content_s": 5.04
+ }
+}

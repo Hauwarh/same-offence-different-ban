@@ -1,0 +1,30 @@
+{
+ "retrieved_ids": [
+  "FA-099",
+  "FA-099",
+  "FA-099",
+  "FA-099",
+  "FA-099",
+  "FA-056",
+  "FA-099",
+  "FA-099"
+ ],
+ "response": {
+  "http_status": 200,
+  "content": "{\n  \"cited_cases\": [\n    {\n      \"case_id\": \"FA-099\",\n      \"player_or_club\": \"Marco Silva (Fulham FC)\",\n      \"ban\": \"Not stated in the retrieved document\",\n      \"fine\": \"Not stated in the retrieved document\",\n      \"verbatim_quote\": \"The Commission concludes that Marco Silva made a positive decision to air his frustrations by these inappropriate media comments.\"\n    }\n  ],\n  \"comparison_summary\": \"Only the Marco Silva January 2024 decision (FA-099) appears in the retrieved chunks; the Nottingham Forest social-media VAR case and the May 2023 Klopp decision are not provided. FA-099 establishes an admitted breach of FA Rule E3.1 for media comments, but the retrieved excerpts do not contain the Commission's final ban or fine, so the three cases' sanctions cannot be compared.\"\n}",
+  "usage": {
+   "prompt_tokens": 5717,
+   "completion_tokens": 3797,
+   "total_tokens": 9514,
+   "prompt_tokens_details": {
+    "cached_tokens": 5632
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 3610
+   }
+  },
+  "finish_reason": "stop",
+  "seconds": 40.61,
+  "first_content_s": 39.68
+ }
+}

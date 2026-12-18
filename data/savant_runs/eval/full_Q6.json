@@ -1,0 +1,18 @@
+{
+ "http_status": 200,
+ "content": "{\n  \"cited_cases\": [\n    {\n      \"case_id\": \"FA-288\",\n      \"player_or_club\": \"Luke Edgar (Basildon United FC)\",\n      \"ban\": \"25 matches\",\n      \"fine\": \"£100\",\n      \"verbatim_quote\": \"LE is suspended from all domestic club football, including friendly fixtures, until such time as Basildon United has completed 25 first team competitive matches\"\n    },\n    {\n      \"case_id\": \"FA-098\",\n      \"player_or_club\": \"Aleksandar Mitrovic (Fulham FC)\",\n      \"ban\": \"8 matches\",\n      \"fine\": \"£75,000\",\n      \"verbatim_quote\": \"a 2-match suspension and a fine of £75,000 for his conduct after the red card. He, therefore, received a total suspension of 8 matches.\"\n    },\n    {\n      \"case_id\": \"FA-317\",\n      \"player_or_club\": \"Paul Dawson (Bamber Bridge FC)\",\n      \"ban\": \"4 matches\",\n      \"fine\": \"£250\",\n      \"verbatim_quote\": \"The Commission imposed a 4 match ban for the behaviour exhibited by Mr Dawson after receiving the red card.\"\n    }\n  ],\n  \"comparison_summary\": \"The bans are 25 matches for Edgar, 8 for Mitrovic and 4 for Dawson, while the fines are £100, £75,000 and £250 respectively, so the longest ban did not carry the largest fine. The documents explain the outcomes through materially different conduct and frameworks: Edgar involved two violent acts, including throwing a ball at the referee from close range and a later act towards a volunteer, and was described as an extremely serious case; Mitrovic involved a push on the referee plus post-red-card pursuit, with the standard three-match ban found clearly insufficient and a substantial fine imposed at Premier League level. Dawson's findings were abusive words and invading the referee's personal space rather than a thrown object, with credit given for accepting the charge, so that case is not directly like-for-like.\"\n}",
+ "usage": {
+  "prompt_tokens": 1551951,
+  "completion_tokens": 7539,
+  "total_tokens": 1559490,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 7100
+  }
+ },
+ "finish_reason": "stop",
+ "seconds": 144.83,
+ "first_content_s": 140.76
+}

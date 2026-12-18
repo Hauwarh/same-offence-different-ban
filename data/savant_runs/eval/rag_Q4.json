@@ -1,0 +1,30 @@
+{
+ "retrieved_ids": [
+  "FA-117",
+  "FA-036",
+  "FA-117",
+  "FA-036",
+  "FA-036",
+  "FA-113",
+  "FA-333",
+  "FA-364"
+ ],
+ "response": {
+  "http_status": 200,
+  "content": "{\n  \"cited_cases\": [\n    {\n      \"case_id\": \"FA-036\",\n      \"player_or_club\": \"Cristian Romero (Tottenham Hotspur FC)\",\n      \"ban\": \"1-match suspension, effective immediately (reduced from an initial 2-match suspension)\",\n      \"fine\": \"£50,000\",\n      \"verbatim_quote\": \"Consequently, it was deemed appropriate to reduce the suspension to one match, effective immediately, and to lower the fine to £50,000.\"\n    },\n    {\n      \"case_id\": \"FA-117\",\n      \"player_or_club\": \"Pedro Neto (Chelsea FC)\",\n      \"ban\": \"One-match ban from playing, to be served at Category 1, starting on 12 March 2026\",\n      \"fine\": \"£70,000\",\n      \"verbatim_quote\": \"It was minded to impose a fine of £100,000 to reflect the seriousness with which it viewed the case, but having taken into account the mitigating factors identified above, it decided to reduce the fine to £70,000.\"\n    }\n  ],\n  \"comparison_summary\": \"Both Romero (FA-036) and Neto (FA-117) received a one-match ban, with Romero fined £50,000 and Neto £70,000; in each case the Commission started from a higher sanction (2 matches and c. £80,000 for Romero, a £100,000 fine for Neto) and reduced it for mitigation such as prompt admission, apology and clean record. The Van Dijk (Liverpool) decision is only referred to second-hand inside these documents and no Van Dijk decision was retrieved, so its case_id, ban and fine cannot be verified here and it is omitted.\"\n}",
+  "usage": {
+   "prompt_tokens": 5235,
+   "completion_tokens": 2406,
+   "total_tokens": 7641,
+   "prompt_tokens_details": {
+    "cached_tokens": 5120
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 2033
+   }
+  },
+  "finish_reason": "stop",
+  "seconds": 29.38,
+  "first_content_s": 26.86
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "http_status": 200,
+ "content": "{\n  \"cited_cases\": [\n    {\n      \"case_id\": \"FA-049\",\n      \"player_or_club\": \"Everton FC\",\n      \"ban\": \"None (fine only)\",\n      \"fine\": \"£300,000\",\n      \"verbatim_quote\": \"We impose a fine of £300,000, and order that Everton should pay the Commission’s costs.\"\n    },\n    {\n      \"case_id\": \"FA-092\",\n      \"player_or_club\": \"Manchester City FC\",\n      \"ban\": \"None (fine only)\",\n      \"fine\": \"£260,000\",\n      \"verbatim_quote\": \"However, the mitigation available to the Club justifies the application of a significant discount in this case. Taking that mitigation into account, we concluded that it was appropriate to reduce the fine to £260,000.\"\n    },\n    {\n      \"case_id\": \"FA-142\",\n      \"player_or_club\": \"Wolverhampton Wanderers FC\",\n      \"ban\": \"None (fine only)\",\n      \"fine\": \"£100,000\",\n      \"verbatim_quote\": \"Accordingly, we impose a financial sanction, in addition to the Action Plan, in the sum of £100,000.\"\n    }\n  ],\n  \"comparison_summary\": \"Everton FC received the largest fine of £300,000, followed by Manchester City FC at £260,000 and Wolverhampton Wanderers FC at £100,000. Everton’s case concerned two pitch incursions with serious harm and risk, Manchester City’s a mass pitch invasion after a title-winning match, and Wolves’ homophobic chanting together with an Action Plan.\"\n}",
+ "usage": {
+  "prompt_tokens": 1551944,
+  "completion_tokens": 3510,
+  "total_tokens": 1555454,
+  "prompt_tokens_details": {
+   "cached_tokens": 1551616
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3158
+  }
+ },
+ "finish_reason": "stop",
+ "seconds": 49.17,
+ "first_content_s": 45.14
+}

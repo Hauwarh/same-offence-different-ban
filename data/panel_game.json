@@ -1,0 +1,274 @@
+{
+ "cases": [
+  {
+   "game_id": "G01",
+   "case_id": "FA-037",
+   "title": "The Phone Slap at Goodison Park",
+   "player_or_club": "Cristiano Ronaldo",
+   "club": "Manchester United FC",
+   "date": "17 November 2022",
+   "rule": "FA Rule E3.1 - Improper Conduct",
+   "category": "Improper Conduct (E3)",
+   "case_brief": "As he limped off after a Premier League match at Everton, Manchester United's Cristiano Ronaldo slapped a mobile phone out of a teenage spectator's hand, breaking it and leaving the boy's hand reddened. He admitted the charge, but argued his reaction was instinctive and driven by concern for his injured leg rather than frustration.",
+   "options": [
+    "2-match ban + £50,000 fine",
+    "3-match ban + £75,000 fine",
+    "1-match ban + £25,000 fine",
+    "2-match ban + £100,000 fine"
+   ],
+   "correct_index": 0,
+   "actual_sanction": "2-match ban + £50,000 fine",
+   "exact_quote": {
+    "quote": "given him maximum credit for the mitigating factors we have identified, we concluded that the appropriate and proportionate sporting sanction was a suspension of two matches.",
+    "ref": "Para 34",
+    "verified": true
+   },
+   "why_panel_decided": "The panel rejected the claim that Ronaldo was acting out of fear for his safety, finding the deliberate, forceful slap was born of frustration and annoyance rather than concern for his well-being. His admission, public apology and clean record earned maximum credit, but the victim was a child and the player's high profile aggravated the offence, so the sanction stayed serious.",
+   "pdf_url": "https://www.thefa.com/-/media/files/thefaportal/governance-docs/discipline-cases/2022/the-fa-v-cristiano-ronaldo---17-november-2022.ashx",
+   "pdf_filename": "the-fa-v-cristiano-ronaldo---17-november-2022.pdf"
+  },
+  {
+   "game_id": "G02",
+   "case_id": "FA-136",
+   "title": "Van Dijk's Tunnel Outburst",
+   "player_or_club": "Virgil van Dijk",
+   "club": "Liverpool FC",
+   "date": "8 September 2023",
+   "rule": "FA Rule E3.1 - Improper Conduct",
+   "category": "Improper Conduct (E3)",
+   "case_brief": "After being sent off at Newcastle, Liverpool defender Virgil van Dijk stayed on the pitch for around 15 seconds after the VAR check and continued to protest to the fourth official. He was charged with improper conduct for his body language, hand gestures and words towards the officials.",
+   "options": [
+    "2-match ban + £150,000 fine",
+    "1-match ban + £100,000 fine",
+    "No ban + £50,000 fine",
+    "3-match ban + £75,000 fine"
+   ],
+   "correct_index": 1,
+   "actual_sanction": "1-match ban + £100,000 fine",
+   "exact_quote": {
+    "quote": "The Commission noted VvD’s privately disclosed remuneration and determined a starting point of £150,000 was appropriate. A reduction of a third of that amount was applied in consideration of VvD’s admission and subsequent apology.",
+    "ref": "Para 22",
+    "verified": true
+   },
+   "why_panel_decided": "The panel found the prolonged incident and continued protest aggravating, but accepted the two-match starting point used for a player dismissed for abusive language, then cut it to one match for his admission. The six-figure fine reflected his disclosed salary and the need for consistency in punishing disrespect towards match officials.",
+   "pdf_url": "https://www.thefa.com/-/media/files/thefaportal/governance-docs/discipline-cases/2023/the-fa-v-virgil-van-dijk---8-september-2023-updated.ashx",
+   "pdf_filename": "the-fa-v-virgil-van-dijk---8-september-2023-updated.pdf"
+  },
+  {
+   "game_id": "G03",
+   "case_id": "FA-125",
+   "title": "The Interview That Crossed the Line",
+   "player_or_club": "Rodrigo Bentancur",
+   "club": "Tottenham Hotspur FC",
+   "date": "14 November 2024",
+   "rule": "E3.2 - Improper Conduct 'Aggravated' breach",
+   "category": "Aggravated Breach (E3.2)",
+   "case_brief": "In a casual interview at his home, Tottenham midfielder Rodrigo Bentancur was asked about a shirt belonging to team-mate Son Heung-min and replied that Sonny's cousins 'all look more or less the same'. The FA charged him with an aggravated breach referencing nationality, race or ethnic origin.",
+   "options": [
+    "6-match ban + £50,000 fine",
+    "10-match ban + £150,000 fine",
+    "7-match ban + £100,000 fine",
+    "8-match ban + £75,000 fine"
+   ],
+   "correct_index": 2,
+   "actual_sanction": "7-match ban + £100,000 fine",
+   "exact_quote": {
+    "quote": "In all the circumstances, we consider that, in terms of culpability and consequences, this breach falls towards the lower end of the guideline range but not the lowest point.",
+    "ref": "Para 49",
+    "verified": true
+   },
+   "why_panel_decided": "The panel found the words objectively insulting and abusive, with a clear implied reference to nationality, race or ethnic origin, even though he said he meant a sarcastic rebuke of the journalist. It placed the case at the lower end of the six-to-twelve-match range but not the bottom, because the remark was made to a journalist with a large following and it was reasonably foreseeable it would be widely shared.",
+   "pdf_url": "https://www.thefa.com/-/media/files/thefaportal/governance-docs/discipline-cases/2024/the-fa-v-rodrigo-bentancur---redacted.ashx",
+   "pdf_filename": "the-fa-v-rodrigo-bentancur---redacted.pdf"
+  },
+  {
+   "game_id": "G04",
+   "case_id": "FA-080",
+   "title": "Klopp's Post-Match Rant at the Referee",
+   "player_or_club": "Jürgen Klopp",
+   "club": "Liverpool FC",
+   "date": "11 November 2022",
+   "rule": "FA Rule E3.1 - Improper Conduct (media comments)",
+   "category": "Media Comments (E3)",
+   "case_brief": "After a dramatic 4-3 win over Tottenham, Liverpool manager Jürgen Klopp criticised referee Paul Tierney in a television interview, suggesting there was a history between them and that a decision had gone against his side. The FA charged him with implying bias and questioning the match official's integrity.",
+   "options": [
+    "£30,000 fine only, no ban",
+    "2-match ban + £25,000 fine",
+    "1-match ban + £50,000 fine",
+    "1-match ban + £30,000 fine"
+   ],
+   "correct_index": 3,
+   "actual_sanction": "1-match ban + £30,000 fine",
+   "exact_quote": {
+    "quote": "a sporting sanction, in the form of a touchline ban, was an indispensable element of the overall sanction to be imposed",
+    "ref": "Para 51",
+    "verified": true
+   },
+   "why_panel_decided": "The Appeal Board found that a fine alone was unduly lenient, ruling that aggressive or confrontational conduct towards a match official should ordinarily bring a touchline ban just as abusive language does. It kept the ban to one match because Klopp had apologised privately to the officials and shown genuine remorse, but left the £30,000 fine in place given the gravity of the comments.",
+   "pdf_url": "https://www.thefa.com/-/media/files/thefaportal/governance-docs/discipline-cases/2022/the-fa-v-jurgen-klopp---appeal-board---11-november-2022.ashx",
+   "pdf_filename": "the-fa-v-jurgen-klopp---appeal-board---11-november-2022.pdf"
+  },
+  {
+   "game_id": "G05",
+   "case_id": "FA-063",
+   "title": "Toney's Betting Case",
+   "player_or_club": "Ivan Toney",
+   "club": "Brentford FC",
+   "date": "23 May 2023",
+   "rule": "E8 - Failure to comply with FA Betting Regulations",
+   "category": "Betting (E8)",
+   "case_brief": "Brentford striker Ivan Toney admitted 232 breaches of the FA's betting rules, including bets on his own team to win and to lose, spot bets on himself, and betting through other people's accounts. The panel had to decide the sanction after finding he had concealed his betting from the FA.",
+   "options": [
+    "8-month ban + £50,000 fine",
+    "12-month ban + £75,000 fine",
+    "6-month ban + £25,000 fine",
+    "10-month ban + £50,000 fine"
+   ],
+   "correct_index": 0,
+   "actual_sanction": "8-month ban + £50,000 fine",
+   "exact_quote": {
+    "quote": "Taking all of those matters into account the Commission reduces the sanction by 3 months to a suspension of 8 months.",
+    "ref": "Para 52",
+    "verified": true
+   },
+   "why_panel_decided": "The panel set a 15-month starting point for the seriousness of the bets, especially those on his own team to lose and on himself to score, then gave about 25% credit for his guilty pleas. It reduced the ban by a further three months for personal mitigation, including his diagnosed gambling addiction, and fined him £50,000.",
+   "pdf_url": "https://www.thefa.com/-/media/files/thefaportal/governance-docs/discipline-cases/2023/the-fa-v-ivan-toney---23-may-2023.ashx",
+   "pdf_filename": "the-fa-v-ivan-toney---23-may-2023.pdf"
+  },
+  {
+   "game_id": "G06",
+   "case_id": "FA-056",
+   "title": "Mitrovic Loses It at Old Trafford",
+   "player_or_club": "Aleksandar Mitrovic",
+   "club": "Fulham FC",
+   "date": "6 April 2023",
+   "rule": "FA Rule E3.1 / Fast Track 6 (Clearly Insufficient Punishment)",
+   "category": "Violent Conduct",
+   "case_brief": "In Fulham's FA Cup quarter-final at Manchester United, Aleksandar Mitrovic confronted referee Chris Kavanagh after a red card, pushing his arm and aggressively shouting in his face before continuing his protests. The FA argued that the standard three-match ban for his red card was clearly insufficient.",
+   "options": [
+    "10-match ban + £100,000 fine",
+    "8-match ban + £75,000 fine",
+    "6-match ban + £50,000 fine",
+    "4-match ban + £75,000 fine"
+   ],
+   "correct_index": 1,
+   "actual_sanction": "8-match ban + £75,000 fine",
+   "exact_quote": {
+    "quote": "determined that it was reasonable, appropriate and proportionate to fine Mr Mitrovic in the sum of £75,000 for the incident.",
+    "ref": "Para 108",
+    "verified": true
+   },
+   "why_panel_decided": "The panel found Mitrovic's conduct a truly exceptional and egregious example of behaviour towards a referee, so it added three matches to the standard red-card suspension. It then dealt separately with his post-red-card conduct, imposing three matches mitigated to two for his apology and early admission, plus a £75,000 fine.",
+   "pdf_url": "https://www.thefa.com/-/media/files/thefaportal/governance-docs/discipline-cases/2023/the-fa-v-fulham-fc-marco-da-silva-and-aleksandar-mitrovic-6-april-2023.ashx",
+   "pdf_filename": "the-fa-v-fulham-fc-marco-da-silva-and-aleksandar-mitrovic-6-april-2023.pdf"
+  },
+  {
+   "game_id": "G07",
+   "case_id": "FA-140",
+   "title": "Kudus Sees Red in a London Derby",
+   "player_or_club": "Mohammed Kudus",
+   "club": "West Ham United FC",
+   "date": "30 October 2024",
+   "rule": "FA Rule E3.1 (player) and FA Rule E20.1 (club)",
+   "category": "Violent Conduct / Mass Confrontation",
+   "case_brief": "In a heated Premier League London derby, Mohammed Kudus was sent off after a confrontation and then struck an opponent in the face with open hands during the ensuing melee. He was charged with violent conduct, and West Ham also faced a club charge for failing to control their players.",
+   "options": [
+    "3-match ban + £90,000 fine",
+    "1-match ban + £30,000 fine",
+    "2-match ban + £60,000 fine",
+    "2-match ban + £30,000 fine"
+   ],
+   "correct_index": 2,
+   "actual_sanction": "2-match ban + £60,000 fine",
+   "exact_quote": {
+    "quote": "It took account of the mitigating factors referred to in paragraph 32 above and concluded that a fine of £60,000 would be appropriate.",
+    "ref": "Para 33",
+    "verified": true
+   },
+   "why_panel_decided": "The panel treated the two acts of violent conduct as separate, with three matches as the starting point for the face strike, but a majority reduced that to two after credit for his admission, sincere apology and clean record. The £60,000 fine, down from £90,000, reflected his income and the seriousness of the conduct.",
+   "pdf_url": "https://www.thefa.com/-/media/files/thefaportal/governance-docs/discipline-cases/2024/the-fa-v-west-ham-united-fc-and-mohammed-kudus.ashx",
+   "pdf_filename": "the-fa-v-west-ham-united-fc-and-mohammed-kudus.pdf"
+  },
+  {
+   "game_id": "G08",
+   "case_id": "FA-128",
+   "title": "Tonali's Self-Reported Betting",
+   "player_or_club": "Sandro Tonali",
+   "club": "Newcastle United FC",
+   "date": "25 April 2024",
+   "rule": "E8 - Failure to comply with FA Betting Regulations",
+   "category": "Betting (E8)",
+   "case_brief": "Newcastle midfielder Sandro Tonali self-reported 50 football bets placed over a three-month period, including four bets on his own club to win, while he was already serving a long betting ban imposed in Italy. The FA had to decide the English sanction for what was, in effect, his first offence here.",
+   "options": [
+    "6-month ban + £50,000 fine",
+    "3-month ban + £20,000 fine",
+    "No ban + £10,000 fine",
+    "2-month suspended ban + £20,000 fine"
+   ],
+   "correct_index": 3,
+   "actual_sanction": "2-month suspended ban + £20,000 fine",
+   "exact_quote": {
+    "quote": "The Commission concluded that the mitigating factors outweighed to a degree the aggravating factors such that the appropriate and proportionate sporting sanction should be reduced to two months suspension.",
+    "ref": "Para 49",
+    "verified": true
+   },
+   "why_panel_decided": "The panel put the case in the betting category covering bets on one's own team to win, and raised the starting point from three to four months because he had bet on matches in which he played, staked large sums and knew the rules. His self-report, full admissions and exceptional cooperation reduced it to two months, and the suspension was suspended because those same factors were compelling.",
+   "pdf_url": "https://www.thefa.com/-/media/files/thefaportal/governance-docs/discipline-cases/2024/the-fa-v-sandro-tonali---2024.ashx",
+   "pdf_filename": "the-fa-v-sandro-tonali---2024.pdf"
+  },
+  {
+   "game_id": "G09",
+   "case_id": "FA-011",
+   "title": "Nottingham Forest's Viral VAR Post",
+   "player_or_club": "Nottingham Forest FC",
+   "club": "Nottingham Forest FC",
+   "date": "27 February 2025",
+   "rule": "FA Rule E3.1 - Improper Conduct",
+   "category": "Social Media Comments (E3)",
+   "case_brief": "After a controversial 2-0 defeat at Everton, Nottingham Forest posted on X that three penalties had not been given and that the club had warned the PGMOL the VAR was a Luton fan. The post was viewed tens of millions of times, and the club was charged with improper conduct for implying bias against the match officials.",
+   "options": [
+    "£500,000 fine",
+    "£750,000 fine",
+    "£1,000,000 fine",
+    "£250,000 fine + 1-match ground ban"
+   ],
+   "correct_index": 1,
+   "actual_sanction": "£750,000 fine",
+   "exact_quote": {
+    "quote": "On any view, it was a heavy penalty, albeit significantly less than that for which The FA was contending. But in our view, a heavy penalty was entirely merited for this very serious offence.",
+    "ref": "Para 69",
+    "verified": true
+   },
+   "why_panel_decided": "The Regulatory Commission found the post implied actual bias against the VAR, involved high culpability and at least high harm, and was an irresponsible social-media attack on a match official's integrity. The Appeal Board agreed a heavy penalty was merited, noting the post had never been taken down and no apology had been made, and found no reason to interfere with the £750,000 fine.",
+   "pdf_url": "https://www.thefa.com/-/media/files/thefaportal/governance-docs/discipline-cases/2025/nottingham-forest-fc-v-the-fa---appeal-board---27-february-2025.ashx",
+   "pdf_filename": "nottingham-forest-fc-v-the-fa---appeal-board---27-february-2025.pdf"
+  },
+  {
+   "game_id": "G10",
+   "case_id": "FA-052",
+   "title": "Slot's Merseyside Derby Meltdown",
+   "player_or_club": "Arne Slot",
+   "club": "Liverpool FC",
+   "date": "25 February 2025",
+   "rule": "FA Rule E20.1 (clubs) and FA Rule E3.1 (participants)",
+   "category": "Mass Confrontation (E20)",
+   "case_brief": "The Merseyside derby at Goodison Park ended 2-2 with a stoppage-time equaliser and a mass confrontation, during which Liverpool manager Arne Slot confronted the referee and assistant referee. Both clubs were charged with failing to control their players, and Slot with improper conduct towards match officials.",
+   "options": [
+    "1-match ban + £70,000 fine",
+    "2-match ban + £70,000 fine",
+    "3-match ban + £100,000 fine",
+    "2-match ban + £50,000 fine"
+   ],
+   "correct_index": 1,
+   "actual_sanction": "2-match ban + £70,000 fine",
+   "exact_quote": {
+    "quote": "Given the above, had it not been for the mitigating factors, the Commission would have imposed a 3-match suspension as well as a fine commensurate with AS’ salary.",
+    "ref": "Para 42",
+    "verified": true
+   },
+   "why_panel_decided": "The panel found Slot had approached the referee twice and the assistant referee once, aggravating matters by his role as a manager and role model and by the global broadcast of the match. His early admission, apology in a press conference and clean record reduced the sanction from a three-match ban and £100,000 fine to two matches and £70,000.",
+   "pdf_url": "https://www.thefa.com/-/media/files/thefaportal/governance-docs/discipline-cases/2025/the-fa-v-everton-fc-liverpool-fc-arne-slot-sipke-hulshoff-25-february-2025.ashx",
+   "pdf_filename": "the-fa-v-everton-fc-liverpool-fc-arne-slot-sipke-hulshoff-25-february-2025.pdf"
+  }
+ ]
+}

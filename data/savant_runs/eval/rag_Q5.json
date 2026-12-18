@@ -1,0 +1,30 @@
+{
+ "retrieved_ids": [
+  "FA-126",
+  "FA-126",
+  "FA-126",
+  "FA-324",
+  "FA-126",
+  "FA-324",
+  "FA-104",
+  "FA-104"
+ ],
+ "response": {
+  "http_status": 200,
+  "content": "{\n  \"cited_cases\": [\n    {\n      \"case_id\": \"FA-126\",\n      \"player_or_club\": \"Sam Finley\",\n      \"ban\": \"Not stated in the provided excerpts (Sanction Range of 6-12 matches discussed)\",\n      \"fine\": \"Not stated in the provided excerpts\",\n      \"verbatim_quote\": \"The Panel decided that a match-based suspension was appropriate. In considering the number of matches to which the suspension should apply, the Panel took into account all of the aggravating a mitigating factors.\"\n    },\n    {\n      \"case_id\": \"FA-104\",\n      \"player_or_club\": \"Milutin Osmajić\",\n      \"ban\": \"Not stated in the provided excerpts\",\n      \"fine\": \"Not stated in the provided excerpts\",\n      \"verbatim_quote\": \"This case concerns an allegation against Preston North End FC player Milutin Osmajić (“MO”). The allegation arose during the EFL Championship match between Burnley FC and Preston North End FC played on the 15 February 2025.\"\n    }\n  ],\n  \"comparison_summary\": \"The Rodrigo Bentancur case is not present in the retrieved documents, so no case_id, ban or fine can be cited for it. For Milutin Osmajić (FA-104) and Sam Finley (FA-126) the retrieved excerpts set out aggravated breach proceedings but do not state the final match bans or fines imposed. A 7 vs 9 vs 13 match comparison therefore cannot be verified from these documents.\"\n}",
+  "usage": {
+   "prompt_tokens": 5910,
+   "completion_tokens": 1286,
+   "total_tokens": 7196,
+   "prompt_tokens_details": {
+    "cached_tokens": 5888
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 962
+   }
+  },
+  "finish_reason": "stop",
+  "seconds": 19.09,
+  "first_content_s": 15.07
+ }
+}

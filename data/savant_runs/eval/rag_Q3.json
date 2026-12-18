@@ -1,0 +1,30 @@
+{
+ "retrieved_ids": [
+  "FA-100",
+  "FA-100",
+  "FA-081",
+  "FA-081",
+  "FA-100",
+  "FA-099",
+  "FA-080",
+  "FA-079"
+ ],
+ "response": {
+  "http_status": 200,
+  "content": "{\n  \"cited_cases\": [\n    {\n      \"case_id\": \"FA-100\",\n      \"player_or_club\": \"Matheus Cunha (Wolverhampton Wanderers FC)\",\n      \"ban\": \"1 match sporting suspension\",\n      \"fine\": \"£50,000\",\n      \"verbatim_quote\": \"The Commission, having carefully considered all of the written and video evidence imposed the following sanction on Mr Cunha: (i) He is given a one match (1) sporting suspension; and (ii) He is fined the sum of £50,000.00.\"\n    },\n    {\n      \"case_id\": \"FA-079\",\n      \"player_or_club\": \"Jürgen Klopp (Liverpool FC)\",\n      \"ban\": \"Not stated in retrieved document\",\n      \"fine\": \"Not stated in retrieved document\",\n      \"verbatim_quote\": \"With the Charge having been admitted by JK the only task for the Commission was to impose a sanction that it considered to be appropriate and proportionate in all the circumstances.\"\n    },\n    {\n      \"case_id\": \"FA-081\",\n      \"player_or_club\": \"Jürgen Klopp (Liverpool FC)\",\n      \"ban\": \"Not stated in retrieved document\",\n      \"fine\": \"Not stated in retrieved document\",\n      \"verbatim_quote\": \"It is important to distinguish between Mr Klopp’s conduct that gave rise to the charge (the television interview) and Mr Klopp’s earlier, on-pitch behaviour.\"\n    }\n  ],\n  \"comparison_summary\": \"Only one Matheus Cunha case (FA-100) appears in the retrieved archive chunks, so the second Cunha case is omitted rather than guessed. Both Klopp Regulatory Commission matters (FA-079 and FA-081) are present, but the retrieved text of those decisions does not state the exact bans or fines imposed, so those figures are omitted. The only fully stated sanction in the retrieved material is Cunha's one-match sporting suspension and £50,000 fine.\"\n}",
+  "usage": {
+   "prompt_tokens": 5476,
+   "completion_tokens": 3390,
+   "total_tokens": 8866,
+   "prompt_tokens_details": {
+    "cached_tokens": 5376
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 2964
+   }
+  },
+  "finish_reason": "stop",
+  "seconds": 28.03,
+  "first_content_s": 24.69
+ }
+}

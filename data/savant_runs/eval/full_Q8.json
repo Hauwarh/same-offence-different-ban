@@ -1,0 +1,18 @@
+{
+ "http_status": 200,
+ "content": "{\n  \"cited_cases\": [\n    {\n      \"case_id\": \"FA-099\",\n      \"player_or_club\": \"Marco Silva (Fulham FC)\",\n      \"ban\": \"None (fine only)\",\n      \"fine\": \"£80,000\",\n      \"verbatim_quote\": \"the Commission concluded that it was not necessary or proportionate in all of the circumstances of this case for there to be a sporting sanction.\"\n    },\n    {\n      \"case_id\": \"FA-111\",\n      \"player_or_club\": \"Nottingham Forest FC\",\n      \"ban\": \"None (fine only)\",\n      \"fine\": \"£750,000\",\n      \"verbatim_quote\": \"In all the circumstances, balancing our assessment of culpability and harm with all of the aggravating and mitigating factors, we have concluded that the appropriate sanction is a financial penalty of £750,000.\"\n    },\n    {\n      \"case_id\": \"FA-081\",\n      \"player_or_club\": \"Jürgen Klopp (Liverpool FC)\",\n      \"ban\": \"2 matches (one match suspended until conclusion of 2023/24 season)\",\n      \"fine\": \"£75,000\",\n      \"verbatim_quote\": \"This charge therefore requires a penalty that has a number of elements. First, it must punish Mr Klopp for the seriousness of the breach, reflecting Mr Klopp’s history of breaches.\"\n    }\n  ],\n  \"comparison_summary\": \"All three matters concerned public criticism of match officials, but the Nottingham Forest case was a club-level social-media post implying actual bias, which produced a £750,000 fine and no ban. Marco Silva, an individual manager, was fined £80,000 with no sporting sanction, while Jürgen Klopp received a two-match touchline ban (one suspended) and a £75,000 fine, reflecting the FA’s treatment of his history of breaches.\"\n}",
+ "usage": {
+  "prompt_tokens": 1551944,
+  "completion_tokens": 8391,
+  "total_tokens": 1560335,
+  "prompt_tokens_details": {
+   "cached_tokens": 1551872
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 7990
+  }
+ },
+ "finish_reason": "stop",
+ "seconds": 117.25,
+ "first_content_s": 110.37
+}

@@ -1,0 +1,30 @@
+{
+ "retrieved_ids": [
+  "FA-317",
+  "FA-317",
+  "FA-248",
+  "FA-317",
+  "FA-098",
+  "FA-098",
+  "FA-288",
+  "FA-056"
+ ],
+ "response": {
+  "http_status": 200,
+  "content": "{\n  \"cited_cases\": [\n    {\n      \"case_id\": \"FA-317\",\n      \"player_or_club\": \"Paul Dawson (Bamber Bridge FC)\",\n      \"ban\": \"4 match ban\",\n      \"fine\": \"£250\",\n      \"verbatim_quote\": \"As a result, The Commission imposed a 4 match ban for the behaviour exhibited by Mr Dawson after receiving the red card.\"\n    },\n    {\n      \"case_id\": \"FA-288\",\n      \"player_or_club\": \"Luke Edgar (Basildon United FC)\",\n      \"ban\": \"Not stated in retrieved document (Commission set a starting point of 20 matches)\",\n      \"fine\": \"Not stated in retrieved document\",\n      \"verbatim_quote\": \"It was aware that in the National League System there are guidelines for offences against match officials, noting that a proven charge of assault on a referee would attract a ban of between five and ten years\"\n    },\n    {\n      \"case_id\": \"FA-098\",\n      \"player_or_club\": \"Aleksandar Mitrovic (Fulham FC)\",\n      \"ban\": \"3 game ban (per the Regulatory Commission's reasoning quoted on appeal)\",\n      \"fine\": \"Not stated in retrieved document\",\n      \"verbatim_quote\": \"we were completely satisfied that the appropriate and proportionate sanction was a ban for 3 games\"\n    }\n  ],\n  \"comparison_summary\": \"The retrieved documents do not support a 25 vs 8 vs 4 match disparity: Dawson received a 4 match ban plus a £250 fine, and the Mitrovic Regulatory Commission reasoning quoted on appeal settled on a 3 game ban, which the FA challenged as unduly lenient. For Edgar, the retrieved chunk states only a 20 match starting point and aggravating factors, with no final ban or fine given. No 25-match or 8-match sanction, and no Mitrovic or Edgar fine, appears in the provided text.\"\n}",
+  "usage": {
+   "prompt_tokens": 5396,
+   "completion_tokens": 1978,
+   "total_tokens": 7374,
+   "prompt_tokens_details": {
+    "cached_tokens": 5376
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1565
+   }
+  },
+  "finish_reason": "stop",
+  "seconds": 21.28,
+  "first_content_s": 16.82
+ }
+}
