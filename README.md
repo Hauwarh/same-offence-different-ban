@@ -8,7 +8,7 @@ Built by **Hauwa Ibrahim** for the Subquadratic Contextmaxxing Competition.
 
 The VAR Review Room is a static site: every tab runs in the browser from pre-computed, verified SubQ Savant results, so no API key is needed to explore it.
 
-- **Live site:** links will be added here once deployed.
+- **Live site (GitHub Pages):** https://hauwarh.github.io/same-offence-different-ban/
 
 ![Head-to-Head hero](media/screenshots/01_matchups_hero.png)
 
