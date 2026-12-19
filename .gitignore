@@ -13,3 +13,8 @@ media/video_work/
 
 # OS / editor noise
 .DS_Store
+
+# Older demo cuts kept on disk locally only; the published demo is media/demo_final_narrated_v2.mp4
+media/demo_broadcast.mp4
+media/demo_creative.mp4
+media/demo_final_narrated.mp4

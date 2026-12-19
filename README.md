@@ -4,6 +4,12 @@
 
 Built by **Hauwa Ibrahim** for the Subquadratic Contextmaxxing Competition.
 
+## Live demo
+
+The VAR Review Room is a static site: every tab runs in the browser from pre-computed, verified SubQ Savant results, so no API key is needed to explore it.
+
+- **Live site:** links will be added here once deployed.
+
 ![Head-to-Head hero](media/screenshots/01_matchups_hero.png)
 
 ---
@@ -97,16 +103,16 @@ A different ban is **not**, by itself, evidence of unfairness. FA panels weigh t
 
 ## Demo video
 
-[`media/demo_broadcast.mp4`](media/demo_broadcast.mp4): a 70-second sports-broadcast walkthrough (1280×720, 30 fps, H.264 + AAC) recorded from the live app, with lower-third captions so it works on muted autoplay.
+[`media/demo_final_narrated_v2.mp4`](media/demo_final_narrated_v2.mp4): an 85-second narrated 1080p sports-broadcast walkthrough (1920×1080, 30 fps, H.264 + AAC stereo) recorded from the live app. It opens cold on a real stadium crowd roar and a referee's whistle, then a calm British narrator talks through five beats, with lower-third captions so it also works on muted autoplay.
 
 | Time | Beat |
 |---|---|
-| 0:00–0:08 | Broadcast cold open and title card |
-| 0:08–0:24 | Head-to-Head: Romero vs van Dijk, PDF receipts, Toney vs Tonali |
-| 0:24–0:39 | You Be the Panel: Ronaldo at Goodison Park, VAR verdict reveal |
-| 0:39–0:51 | Precedent Explorer: insights, search and filters |
-| 0:51–1:04 | Savant vs RAG scorecard and question inspector |
-| 1:04–1:10 | Broadcast outro |
+| 0:00–0:06 | Cold open: stadium crowd roar, referee whistle and title card |
+| 0:06–0:30 | The problem and the archive: two similar cases side by side, then all 473 FA Written Reasons PDFs (3,875 pages, 1,552,928 tokens) read together in one Savant call |
+| 0:30–0:46 | Head-to-Head: matchup cards with PDF receipts, Romero vs van Dijk and Toney vs Tonali |
+| 0:46–0:56 | You Be the Panel: Ronaldo at Goodison Park, then the VAR verdict reveal |
+| 0:56–1:14 | Precedent Explorer across all 473 rulings, then the Savant vs RAG scorecard |
+| 1:14–1:25 | Broadcast outro |
 
 ## Reproducing the project
 
@@ -163,7 +169,7 @@ data/
 webapp/                       app source and build/verification scripts
 docs/                         deployable static site (GitHub Pages / Vercel)
 media/screenshots/            app screenshots
-media/demo_broadcast.mp4      demo video
+media/demo_final_narrated_v2.mp4  85-second narrated demo video
 ```
 
 ## Data and fairness note
