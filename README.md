@@ -116,7 +116,7 @@ A different ban is **not**, by itself, evidence of unfairness. FA panels weigh t
 
 ## Reproducing the project
 
-Requirements: Python 3, `curl`, `poppler-utils` (`pdftotext`, `pdfinfo`), `ffmpeg`, and a SubQ API key in `SUBQ_API_KEY` for the Savant calls. Run everything from the repository root.
+Requirements: Python 3, `curl`, `poppler-utils` (`pdftotext`, `pdfinfo`), and a SubQ API key in `SUBQ_API_KEY` for the Savant calls. Run everything from the repository root.
 
 The large source files are **not** stored in git: `data/pdfs/` (226 MB), `data/extracted/` and `data/savant_corpus.txt` (7 MB). Steps 1–3 rebuild them. The FA case index (`data/index/`) and all manifests and verified results are included.
 
@@ -137,7 +137,6 @@ python3 build_savant_corpus.py    # -> data/savant_corpus.txt (473 docs), data/s
 python3 run_matchups.py           # 10 Head-to-Head matchups -> data/matchups.json
 python3 run_panel_and_insights.py # 10 panel game cases + 5 insights -> data/panel_game.json, data/insights.json
 python3 run_eval.py               # Savant full context vs BM25 top-8 RAG -> data/eval_scorecard.json
-python3 finish_eval.py            # completes/repairs any eval calls that hit rate limits, rewrites the scorecard
 
 # 5. Verify every quote word-for-word against the extracted PDF text, and every PDF link
 python3 verify_receipts.py        # expect 30/30 quotes and 30/30 URLs
@@ -150,10 +149,9 @@ python3 -m http.server 8000 --directory docs   # open http://localhost:8000/
 ```
 
 Notes:
-- `savant_client.py` handles the Savant API calls (streaming, `prompt_cache_key`, `x-session-id`). `retry_eval.py` retries individual failed eval questions.
+- `savant_client.py` handles the Savant API calls (streaming, `prompt_cache_key`, `x-session-id`).
 - Savant re-runs will not reproduce the exact same wording, because the model's temperature is fixed; the verified JSON files in `data/` are the checked results used by the app.
-- `webapp/build_data.py` bundles the verified JSON into `docs/data/site_data.json`. `webapp/verify_site.py` runs the Playwright browser checks (needs Playwright and Chrome).
-- The demo video is rebuilt with `media/record_demo.py` (records the live app; needs `docs/` served locally), `media/make_cards.py` (title and outro cards), `media/make_audio.py` (synthesized soundtrack) and `media/assemble_demo.py` (captions, cuts and final mux).
+- `webapp/build_data.py` bundles the verified JSON into `docs/data/site_data.json`.
 
 ## Repository layout
 
@@ -166,7 +164,7 @@ data/
   insights.json               5 cross-archive insights
   eval_scorecard.json         Savant vs BM25 RAG benchmark
   savant_runs/                raw Savant outputs
-webapp/                       app source and build/verification scripts
+webapp/                       app source and static build script
 docs/                         deployable static site (GitHub Pages / Vercel)
 media/screenshots/            app screenshots
 media/demo_final_narrated_v2.mp4  85-second narrated demo video

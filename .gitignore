@@ -18,3 +18,16 @@ media/video_work/
 media/demo_broadcast.mp4
 media/demo_creative.mp4
 media/demo_final_narrated.mp4
+
+# Local scratch, logs, and video-production helper scripts
+media/assemble_demo.py
+media/make_audio.py
+media/make_cards.py
+media/record_demo.py
+data/index/download.log
+data/index/fa_written_reasons_page.html
+data/index/cases_compact.txt
+retry_eval.py
+finish_eval.py
+webapp/verify_site.py
+webapp/data/site_data.json
